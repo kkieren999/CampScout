@@ -1,0 +1,9 @@
+# Raw permits, source downloads, working files
+.cache/
+raw/
+*.part
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
