@@ -20,6 +20,18 @@ npm run dev
 - Direct reservations are handled by official services. Eight featured links are verified from Queensland Parks pages in this snapshot. All other entries use the corresponding official campground page. A permit area can cover multiple camps.
 - [Photo credits](src/credits.json) include authors, source pages and licences. Images are resized, converted to WebP and cropped for display, with each version retained under the linked licence. Photos show park or regional scenery. Labelled artwork fills remaining gaps. The hero is an original AI-generated illustration. [Browser software and fonts](public/licences.txt) and [map credits](public/map/README.txt) have separate licences.
 
+## Trip planner
+
+[Plan a trip](https://campscout-queensland.racingelm2048.chatgpt.site/#/plan) or choose **Add to trip** on a campground profile. Start with the next Friday–Sunday weekend in Queensland, switch to the following Monday–Wednesday, or set your own dates. You can compare up to three campgrounds. Search all parks, use the same facility filters as discovery, or limit the selection to places you have saved. Tap a campground name for the full profile.
+
+- The check-in date counts as the first night. Check-out is excluded. All calendar calculations use date-only values, with the current day determined in Australia/Brisbane. Stays are limited to 1–366 nights in the planner. The park sets its own permit limits.
+- The comparison shows two separate historical averages for people booked per night. The seasonal value weights the monthly means by the number of nights in each month. The weekday value weights the weekday means by the nights of the week included in the trip. The chart highlights those weekdays. The relative seasonal figure compares each area to its own busiest month. We cannot infer a month-by-weekday average from these separate totals.
+- Suggestions compare equal-length stays starting one to seven days later. All nights must lie in the original arrival month. The earliest alternative with the lowest weekday average wins only if it improves on the selected dates. Choosing it updates all columns. Holidays, events, closures and individual site capacity are not modelled. Never interpret this as a forecast or confirmation of vacancies.
+- A listing with missing or limited history, or no recorded bookings in any relevant month or weekday, has no estimated averages or suggested dates. Shared permit groups are labelled. The planner never combines their totals.
+- The most recent edited trip is saved locally. Shared links store only arrival, departure and campground IDs in the URL fragment. Visiting a shared link does not replace an existing draft until you edit it. After dates pass, a locally restored trip keeps the places and moves the dates to the next weekend. A shared link preserves its original dates.
+
+The implementation lives in [Planner.tsx](src/Planner.tsx), [planning.ts](src/planning.ts) and [trip.ts](src/trip.ts). The date, comparison and link tests run with the other web tests.
+
 ## Data foundations
 
 The directory, historical statistics and Python importer can be used independently of the web app.

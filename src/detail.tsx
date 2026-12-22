@@ -1,5 +1,5 @@
 import {useState} from 'react'
-import {CalendarDays, MapPin, Info, Map as MapIcon} from 'lucide-react'
+import {CalendarRange, CalendarDays, MapPin, Info, Map as MapIcon} from 'lucide-react'
 import {Dialog, Save, Picture, formatMean, type SaveProps} from './common'
 import {formatMonth, months, regions, tagLabel, type HistoryStats} from './data'
 import {credits} from './photos'
@@ -43,7 +43,7 @@ function Chart({data,month,span}:{data:HistoryStats,month:number,span:string}) {
     <p className="muted">Bookings recorded in {data.active_months} months from {formatMonth(data.first_month)} to {formatMonth(data.last_month)}. Averages include days without bookings. Closures and changes in reporting can reduce these figures.</p>
   </section>
 }
-export function Profile({camp,month,span,close,onMap,...save}:SaveProps & {month:number,span:string,close:()=>void,onMap:()=>void}) {
+export function Profile({camp,month,span,close,onMap,onPlan,planLabel,...save}:SaveProps & {month:number,span:string,close:()=>void,onMap:()=>void,onPlan:()=>void,planLabel:string}) {
   const [all,setAll]=useState(false)
   return <Dialog title={camp.name} wide close={close}>
     <Picture camp={camp} full/>
@@ -55,6 +55,7 @@ export function Profile({camp,month,span,close,onMap,...save}:SaveProps & {month
       <div className="actions">
         <a className="primary" href={camp.booking||camp.url} target="_blank" rel="noreferrer">
           <CalendarDays size={18}/>{camp.booking?'Check availability':'Booking information'}</a>
+        <button className="outline" onClick={onPlan}><CalendarRange size={18}/>{planLabel}</button>
         <button className="outline" onClick={onMap}><MapIcon size={18}/> View on map</button>
       </div>
       <p className="muted">Check <a href={camp.url} target="_blank" rel="noreferrer">official park details</a> for current restrictions, permits and closures. CampScout shows historical bookings only.</p>
@@ -85,7 +86,7 @@ export function Sources({span,close}:{span:string,close:()=>void}) {
     <h3>Sources</h3>
     <p>© State of Queensland. CampScout adapts <a href="https://www.data.qld.gov.au/dataset/camping-and-vehicle-permits">camping permits</a> and the <a href="https://parks.qld.gov.au/parks?type=campground">park directory</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Coordinates are checked against QSpatial tourist points.</p>
     <p>Descriptions © <a href="https://www.detsi.qld.gov.au/help/legal/copyright">State of Queensland (Department of the Environment, Tourism, Science and Innovation)</a> 2017–2026, CC BY 4.0. Some descriptions shortened.</p>
-    <p>Maps use <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> and <a href="./map/README.txt">Natural Earth and Leaflet</a>. <a href="./licences.txt">Font and software licences</a>. Saved campgrounds stay in this browser.</p>
+    <p>Maps use <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> and <a href="./map/README.txt">Natural Earth and Leaflet</a>. <a href="./licences.txt">Font and software licences</a>. Your shortlist and edited trip are stored in this browser. A shared trip link contains dates and campground IDs only.</p>
     <h3>Photography</h3>
     <p>The cover is an AI-generated Queensland camping illustration. Photos show the park or indicated region and may be cropped and resized. Each remains under its linked licence.</p>
     {Object.entries(credits).map(([key,info])=><div key={key} className="credit">

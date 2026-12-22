@@ -1,15 +1,18 @@
 import {useEffect, useState, useMemo, useRef, lazy, Suspense} from 'react'
 import {createRoot} from 'react-dom/client'
-import {Compass, Heart, Map as MapIcon, MapPin, SearchX, X, ChevronDown} from 'lucide-react'
+import {CalendarRange, Compass, Heart, Map as MapIcon, MapPin, SearchX, X, ChevronDown} from 'lucide-react'
 import {Card,Choice} from './common'
 import {Filters,Region,SearchBar} from './filters'
 import {initial,loadData,select,regions,groups,months,type Criteria,type Sort} from './data'
 import {Profile,Sources} from './detail'
 import './style.css'
+import Planner from './Planner'
+import {defaultTrip,readTrip,parseTrip,writeTrip,type Trip} from './trip'
+import {today} from './planning'
 
 const MapView=lazy(()=>import('./MapView'))
 const sorts:Sort[]=['Featured','Name A–Z','Most booked','Lowest average']
-const nav=[['discover','Discover',Compass],['map','Explore map',MapIcon],['saved','Saved',Heart]] as const
+const nav=[['discover','Discover',Compass],['map','Explore map',MapIcon],['plan','Trip planner',CalendarRange],['saved','Saved',Heart]] as const
 type Page=typeof nav[number][0]
 const storeKey='campscout:saved:v1'
 
@@ -18,6 +21,12 @@ function readSaved():string[] {
     const raw=JSON.parse(localStorage.getItem(storeKey)||'[]')
     return Array.isArray(raw)?raw.filter(v=>typeof v==='string'):[]
   }catch{return []}
+}
+
+const tripKey='campscout:trip:v1'
+function storedTrip(){
+  try{return readTrip(localStorage.getItem(tripKey),today())}
+  catch{return defaultTrip(today())}
 }
 
 function route(){
@@ -34,10 +43,11 @@ function route(){
     month:Number.isInteger(month)&&month>=0&&month<12?month:-1,q:query.get('q')??'',
     sort:sorts.includes(sort)?sort:'Featured'
   }
-  const validPage:Page=page==='map'||page==='saved'?page:'discover'
-  return {page:validPage,camp,criteria,focus:query.get('pin')??''}
+  const validPage:Page=page==='map'||page==='saved'||page==='plan'?page:'discover'
+  const trip=validPage==='plan'?parseTrip(query,storedTrip()):storedTrip()
+  return {page:validPage,camp,criteria,trip,focus:query.get('pin')??''}
 }
-function href({page,camp,criteria:c,focus}:ReturnType<typeof route>) {
+function href({page,camp,criteria:c,trip,focus}:ReturnType<typeof route>) {
   const p=new URLSearchParams()
   if(camp && page!=='discover')p.set('from',page)
   if(c.region)p.set('region',c.region)
@@ -46,6 +56,7 @@ function href({page,camp,criteria:c,focus}:ReturnType<typeof route>) {
   c.tags.forEach(t=>p.append('tag',t))
   if(c.sort!=='Featured')p.set('sort',c.sort)
   if(focus)p.set('pin',focus)
+  if(page==='plan')writeTrip(p,trip)
   return '#/'+(camp?'camp/'+camp:page)+(p.size?'?'+p:'')
 }
 function Brand(){
@@ -53,7 +64,8 @@ function Brand(){
 }
 function App(){
   const [view,setView]=useState(route)
-  const {criteria,page,camp,focus}=view
+  const {criteria,page,camp,focus,trip}=view
+  const planning=page==='plan'
   const [data,setData]=useState<Awaited<ReturnType<typeof loadData>>>()
   const [failed,setFailed]=useState(false)
   const [saved,setSaved]=useState(readSaved)
@@ -79,7 +91,7 @@ function App(){
     return ()=>window.removeEventListener('popstate',onHistory)
   },[])
   useEffect(()=>{
-    document.title=(current?.name??(home?'Discover Queensland campgrounds':map?'Explore map':'Saved campgrounds'))+' | CampScout'
+    document.title=(current?.name??(home?'Discover Queensland campgrounds':map?'Explore map':planning?'Trip planner':'Saved campgrounds'))+' | CampScout'
   },[current,page])
   function go(v:ReturnType<typeof route>,replace=false) {
     if(replace)history.replaceState(history.state,'',href(v))
@@ -90,8 +102,33 @@ function App(){
     go({...view,focus:'',criteria:{...criteria,...c}},true)
     setLimit(12)
   }
-  function navigate(next:Page,pin=''){
-    go({criteria:next==='saved'||savedOnly?initial:criteria,page:next,camp:'',focus:pin},!!camp)
+  function rememberTrip(next:Trip) {
+    try{localStorage.setItem(tripKey,JSON.stringify(next))}catch{setWarn(true)}
+  }
+  function updateTrip(patch:Partial<Trip>){
+    const revised={...trip,...patch}
+    rememberTrip(revised)
+    go({...view,trip:revised},true)
+  }
+  function navigate(next:Page,pin='',add=''){
+    let revised=trip
+    let filters=next==='saved'||savedOnly?initial:criteria
+    if(next==='plan'){
+      if(!planning && !trip.ids.length && criteria.month>=0){
+        const now=today()
+        const month=String(criteria.month+1).padStart(2,'0')
+        const year=Number(now.slice(0,4))+Number(month<now.slice(5,7))
+        const first=year+'-'+month+'-01'
+        revised=defaultTrip(first<now?now:first)
+      }
+      if(add&&!trip.ids.includes(add)&&trip.ids.length<3){
+        revised={...revised,ids:[...revised.ids,add]}
+        rememberTrip(revised)
+      }
+      filters={...filters,month:-1,sort:'Featured',q:add?'':filters.q}
+    }
+    if(pin)filters=initial
+    go({criteria:filters,page:next,camp:'',focus:pin,trip:revised},!!camp)
     setLimit(12)
     window.scrollTo(0,0)
   }
@@ -134,6 +171,7 @@ function App(){
       <div className="region"><Region {...{criteria,change}}/></div>
     </div></header>
     <main>
+      {planning?<Planner camps={data?.camps??[]} {...{criteria,change,trip,saved,toggle,open,warn,failed}} update={updateTrip} span={data?.span??''}/>:<>
       {home?<div className="hero"><div className="wrap">
         <h1>Find your next escape<span>.</span></h1>
         <p>Discover Queensland campgrounds and the best times to visit.</p>
@@ -156,13 +194,16 @@ function App(){
           <Suspense fallback={<div className="map-area">Loading map…</div>}><MapView camps={results} focus={focus} open={open}/></Suspense>
         </div>:<section className="directory">{heading}{cards}</section>}
       </div>
+      </>}
     </main>
     <footer><div className="wrap">
       <p>© State of Queensland · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Adapted by CampScout<br/>
       {data?.span} · Historical bookings only. Check current availability with the park.</p>
       <button className="under" onClick={()=>setInfo(true)}>Data and photo credits</button>
     </div></footer>
-    {current&&data&&<Profile key={current.id} camp={current} saved={saved.includes(current.id)} toggle={toggle} span={data.span} month={criteria.month} close={close} onMap={()=>navigate('map',current.id)}/>}
+    {current&&data&&<Profile key={current.id} camp={current} saved={saved.includes(current.id)} toggle={toggle} span={data.span} month={criteria.month} close={close} onMap={()=>navigate('map',current.id)}
+      planLabel={trip.ids.includes(current.id)?'View in trip':trip.ids.length===3?'Manage trip':'Add to trip'}
+      onPlan={()=>planning && trip.ids.includes(current.id)?close():navigate('plan','',current.id)}/>}
     {camp&&data&&!current&&<div className="invalid" role="alert">Campground no longer listed. <button className="under" onClick={close}>Dismiss</button></div>}
     {info&&<Sources span={data?.span??''} close={()=>setInfo(false)}/>}
   </>

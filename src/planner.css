@@ -1,0 +1,136 @@
+/* The trip planner shares the site's heading, filter, and button styles. */
+.sr-only{clip-path:inset(50%);overflow:hidden;position:absolute;width:1px;height:1px;white-space:nowrap}
+.plan-hero{background:linear-gradient(90deg,#08291fde,#061e1594 40%,#0a22151c),url('/images/QGHMNP14.webp') center 52%/cover;color:white}
+.plan-hero .wrap{padding-block:clamp(36px,4vw,65px) 86px}
+.plan-hero h1{font-size:clamp(2.7rem,4.2vw,4.1rem);letter-spacing:-.055em}
+.plan-hero h1 span{color:#ff904e}
+.plan-hero p{font-size:clamp(1rem,1.4vw,1.28rem);margin-top:8px}
+.date-box,.date-inputs,.presets,.plan-heading,.plan-tools,.plan-heading h2,.finder-tools,.plan-search,.option-actions,.option-actions span,.plan-dates,.planner-count,.compare-links,.stay-length,.window strong{display:flex;align-items:center;gap:12px}
+.date-box,.plan-heading,.finder-tools,.option-actions,.planner-count,.compare-links{justify-content:space-between;flex-wrap:wrap}
+.date-box{margin:-50px 0 0;position:relative;background:white;border:1px solid #e0e7e2;border-radius:18px;box-shadow:0 6px 24px #0629170c;padding:22px 30px}
+.date-inputs{flex:1;gap:clamp(16px,3vw,50px)}
+.date-inputs label{font-size:.88rem;color:var(--muted);display:grid;gap:3px;font-weight:530;min-width:0}
+.date-inputs input{width:166px;min-width:0;margin:0;border:none;background:transparent;color:var(--dark);padding:2px 0;font-size:1.08rem;font-weight:680;cursor:pointer}
+.date-inputs input::-webkit-calendar-picker-indicator{opacity:.7;cursor:pointer}
+.date-inputs label+label{padding-left:clamp(16px,3vw,50px);border-left:1px solid var(--line)}
+.stay-length{font-weight:620;color:var(--green);gap:7px}
+.presets,.plan-tools{gap:10px;flex-wrap:wrap}
+.plan-tools .outline,.plan-tools .primary,.option-actions .outline,.compare-links .outline{font-size:.93rem;min-height:42px;padding:9px 16px}
+.comparison,.finder{scroll-margin-top:15px}
+.plan-heading{margin:34px 0 18px}
+.plan-dates{color:var(--green);font-weight:650;gap:7px}
+.plan-note,.explain p{font-size:.95rem;color:var(--muted);margin:9px 0 18px;max-width:92ch}
+.comparison-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.comparison-grid.size-1,.comparison-grid.size-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.compared{border-radius:18px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
+.compare-image,.option-card{position:relative}
+.compare-image .picture{height:clamp(155px,14vw,225px)}
+.remove{left:14px;right:auto}
+.compare-content{padding:19px 22px 21px;flex:1;display:flex;flex-direction:column}
+.compare-name{min-height:90px}
+.compare-content h3 button,.option-card h3 button{font:inherit;letter-spacing:inherit;display:block;text-align:left}
+.compare-content h3 button:hover,.option-card h3 button:hover{color:var(--green);text-decoration:underline}
+.compare-name p,.option-card p,.trip-stats p,.trip-stats span,.compared dt{font-size:.91rem;color:var(--muted)}
+.compare-name p,.option-card p{margin-top:6px}
+.trip-stats{border-top:1px solid var(--line);padding:15px 0;min-height:224px}
+.trip-stats>div:not(.week-chart){display:flex;align-items:center;justify-content:space-between;gap:7px}
+.trip-stats strong{font-size:1.15rem;color:var(--pine)}
+.trip-stats p{margin-top:7px}
+.week-chart{display:flex;gap:6px;height:82px}
+.week-chart>div{display:flex;flex:1;flex-direction:column;align-items:center;justify-content:flex-end;gap:4px}
+.week-chart .week-bar{width:100%;max-width:45px;background:#d1e5d9;border-radius:4px 4px 0 0}
+.week-chart .in-stay .week-bar{background:#16714e}
+.week-chart span{font-size:.81rem}
+.in-stay span{font-weight:720;color:var(--green)}
+.window{background:#f5f6f5;border-radius:14px;padding:14px 16px;font-size:.93rem;line-height:1.45;min-height:142px}
+.window.lower{background:#eaf5ed;color:var(--pine)}
+.window strong{gap:7px}
+.window p{margin-top:5px}
+.window .under{margin-top:8px}
+.compared dl{margin:17px 0}
+.compared dt{margin:4px 0}
+.compared dd{font-size:.96rem;font-weight:530;margin:0 0 12px;min-height:1.5em}
+.compare-links{margin-top:auto;border-top:1px solid var(--line);padding-top:15px}
+.explain{margin-top:20px;padding-block:10px}
+.explain summary{cursor:pointer;color:var(--green);font-weight:650}
+.add-place{border:1px dashed #96bbaa;border-radius:18px;background:#f6faf7;color:var(--pine);height:clamp(156px,14vw,226px);flex-direction:column}
+.add-place:hover{background:var(--light)}
+.finder-tools{margin-top:20px}
+.plan-search{width:min(100%,570px);border-radius:40px;border:1px solid #cfd9d4;padding-inline:19px;gap:11px}
+.plan-search input{min-width:0;flex:1;border:none;outline:none;padding:13px 0;background:transparent}
+.plan-search:focus-within{border-color:var(--green);box-shadow:0 0 0 2px #165b4222}
+.planner-count{border-top:1px solid #e4e8e6;padding:18px 0;font-size:.92rem;font-weight:560;color:var(--muted)}
+.option-card{display:flex;flex-direction:column}
+.option-card .picture{aspect-ratio:1.92;border-radius:16px}
+.option-card h3{margin-top:14px}
+.option-card h3 button:after{content:"";position:absolute;inset:0 0 58px}
+.option-card p{margin-bottom:12px}
+.option-actions{margin-top:auto;gap:8px;position:relative}
+.option-actions span{gap:6px;color:var(--green);font-size:.91rem;font-weight:590}
+.option-actions .outline{padding:8px 14px;gap:5px;color:var(--green)}
+.finder .plan-note{margin-top:28px}
+.share-plan input{display:block;width:100%;border-radius:10px;border:1px solid var(--line);padding:12px;margin:18px 0}
+@media(max-width:1150px){
+  .nav-bar nav{gap:22px}
+  .nav-bar nav a{font-size:.93rem}
+  .date-box{padding:19px 22px}
+  .date-inputs,.date-inputs label+label{gap:18px}
+  .date-inputs label+label{padding-left:18px;gap:3px}
+  .date-inputs input{width:154px}
+  .compare-content{padding:15px}
+  .comparison-grid{gap:14px}
+  .compare-links .outline{padding-inline:10px}
+}
+@media(max-width:1020px){
+  .nav-bar nav{gap:19px}
+  .nav-bar nav a{gap:5px}
+  .nav-bar{grid-template-columns:auto 1fr minmax(127px,16%)}
+  .comparison-grid.size-3{overflow-x:auto;scroll-snap-type:x proximity;grid-template-columns:repeat(3,minmax(292px,1fr));padding-bottom:10px}
+  .compared{scroll-snap-align:start}
+  .plan-search{width:min(100%,410px)}
+  .date-inputs input{width:145px;font-size:1rem}
+  .presets .chip{padding-inline:10px}
+}
+@media(max-width:870px){
+  .nav-bar{grid-template-columns:1fr auto;grid-template-rows:58px 44px;height:auto}
+  .nav-bar nav{grid-column:1/-1;grid-row:2;justify-content:space-between;gap:0}
+  .region .choice{max-width:42vw}
+  .date-inputs{flex-basis:100%;justify-content:space-between}
+  .plan-tools .outline,.plan-tools .primary{font-size:.89rem;padding:8px 13px}
+}
+@media(max-width:700px){
+  .comparison-grid.size-1{grid-template-columns:1fr}
+  .comparison-grid.size-2,.comparison-grid.size-3{overflow-x:auto;scroll-snap-type:x proximity;margin-right:-5vw;padding-right:5vw;padding-bottom:10px;grid-auto-columns:min(80vw,340px);grid-auto-flow:column;grid-template-columns:none}
+  .plan-search{width:100%}
+  .add-place{height:70px;flex-direction:row}
+  .plan-tools{gap:7px}
+  .date-box{margin-top:-38px;padding:17px;gap:14px}
+  .date-inputs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .date-inputs label+label{padding-left:9px}
+  .date-inputs input{width:100%;max-width:175px}
+  .stay-length{grid-column:1/-1;font-size:.94rem}
+  .presets .chip{min-height:35px;padding:6px 12px}
+  .plan-hero .wrap{padding:26px 0 68px}
+  .plan-hero h1{font-size:2.4rem}
+  .plan-heading{margin:24px 0 14px}
+  .plan-heading h2{font-size:1.35rem}
+  .plan-heading .count{font-size:.83rem}
+  .compare-name,.size-1 .trip-stats{min-height:0}
+  .compare-name{padding-bottom:15px}
+  .planner-count{padding-block:14px}
+  .plan-tools .under{font-size:.88rem}
+  .plan-tools .outline,.plan-tools .primary{gap:5px;font-size:.86rem;padding-inline:11px}
+}
+@media(max-width:525px){
+  .nav-bar nav a{flex-direction:column;justify-content:center;gap:2px;font-size:.81rem;line-height:1.3;min-width:18%;padding-bottom:7px}
+  .nav-bar nav a small{position:absolute;right:1px;top:-2px;font-size:.72rem}
+  .nav-bar{grid-template-rows:55px 51px}
+  .nav-bar nav svg{width:19px}
+  .nav-bar nav a[aria-current]:after{height:2px}
+  .plan-dates{font-size:.92rem}
+}
+@media(max-width:375px){
+  .date-inputs{grid-template-columns:1fr}
+  .date-inputs label,.date-inputs label+label{display:flex;align-items:center;justify-content:space-between;gap:5px;border:none;padding:0}
+  .date-inputs input{max-width:140px}
+}
