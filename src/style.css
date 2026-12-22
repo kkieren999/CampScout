@@ -81,12 +81,11 @@ header{background:#fff}
 .camp-card{position:relative;min-width:0}
 .picture{position:relative;background:#e6eee8;overflow:hidden;isolation:isolate}
 .camp-card .picture{aspect-ratio:1.68;border-radius:17px}
-.picture>img,.picture>.illustration{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s ease}
+.picture>.illustration{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s ease}
 .photo-label{position:absolute;bottom:10px;left:12px;margin-right:10px;font-size:.78rem;background:#142b23c9;color:#fff;border-radius:6px;padding:3px 7px;overflow-wrap:anywhere}
 .camp-card h3{margin:15px 0 7px;font-size:1.3rem;font-weight:780;line-height:1.24}
 .camp-card h3 a{text-decoration:none}
 .camp-card h3 a:after{content:"";position:absolute;inset:0;border-radius:17px}
-.camp-card:hover .picture>img{transform:scale(1.035)}
 .camp-card:hover h3{color:var(--green)}
 .park,.metric,.location{gap:6px;line-height:1.45;font-size:.92rem}
 .park{color:var(--muted)}

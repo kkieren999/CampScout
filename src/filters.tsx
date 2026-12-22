@@ -1,5 +1,6 @@
 import {useState} from 'react'
-import {CarFront, Toilet, PawPrint, Waves, Caravan, ShowerHead, Flame, MapPin, SlidersHorizontal, CalendarDays, Search, X, Check, Tent} from 'lucide-react'
+import {CarFront, Toilet, PawPrint, Waves, Caravan, ShowerHead, Flame, MapPin, SlidersHorizontal, CalendarDays, Search, X, Check, Tent, Images} from 'lucide-react'
+import {photoFilters} from './photos'
 import {Choice,Dialog} from './common'
 import {groups,months,regions,matches,type Camp,type Criteria} from './data'
 
@@ -38,6 +39,14 @@ function FilterPanel({criteria,change,camps,close}:FilterProps&{camps:Camp[],clo
     <div className="inset filter-panel">
       <h2>Filters</h2>
       <h3>Region</h3><Region criteria={draft} change={c=>setDraft({...draft,...c})}/>
+      <h3>Photos</h3>
+      <div className="filter-choices">
+        {(['gallery','campground'] as const).map(value=><button className="chip" key={value}
+          aria-pressed={draft.photos===value} onClick={()=>setDraft({...draft,photos:draft.photos===value?'':value})}>
+          {draft.photos===value&&<Check size={16}/>}{photoFilters[value]}
+        </button>)}
+      </div>
+      <p className="muted">Galleries can include park scenery. Campground photos were taken at the camping area itself.</p>
       {sections.map(([title,items])=><div key={title}>
         <h3>{title}</h3><div className="filter-choices">
           {items.map(t=><button key={t} className="chip" aria-pressed={draft.tags.includes(t)}
@@ -47,17 +56,20 @@ function FilterPanel({criteria,change,camps,close}:FilterProps&{camps:Camp[],clo
       <p className="muted">Results must match every selected filter. Check current conditions and rules with the park.</p>
     </div>
     <div className="panel-foot">
-      <button className="under" onClick={()=>setDraft({...draft,region:'',tags:[]})}>Reset filters</button>
+      <button className="under" onClick={()=>setDraft({...draft,region:'',tags:[],photos:''})}>Reset filters</button>
       <button className="primary" onClick={()=>{change(draft);close()}}>Show {count} {count===1?'result':'results'}</button>
     </div>
   </Dialog>
 }
 export function Filters({criteria,change,camps}:FilterProps &{camps:Camp[]}) {
   const [show,setShow]=useState(false)
-  const n=criteria.tags.length+Number(!!criteria.region)
+  const n=criteria.tags.length+Number(!!criteria.region)+Number(!!criteria.photos)
   return <div className="filter-row wrap">
     <button className="chip filter-button" onClick={()=>setShow(true)}><SlidersHorizontal size={18}/>Filters{n>0?' ('+n+')':''}</button>
     <div className="quick">
+      <button className="chip" aria-pressed={!!criteria.photos} onClick={()=>change({photos:criteria.photos?'':'gallery'})}>
+        <Images size={19}/>{photoFilters[criteria.photos||'gallery']}
+      </button>
       {quick.map(([name,Icon])=><button key={name} className="chip" aria-pressed={criteria.tags.includes(name)}
         onClick={()=>change({tags:toggle(criteria.tags,name)})}><Icon size={19}/>{name}</button>)}
     </div>

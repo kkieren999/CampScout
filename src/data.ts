@@ -1,3 +1,4 @@
+import {matchesPhotos, type PhotoFilter} from './photos.ts'
 export const months = ['January','February','March','April','May','June','July','August','September','October','November','December']
 export const regions: Record<string,string> = {
   brisbane:'Brisbane', bundaberg:'Bundaberg', capricorn:'Capricorn', 'fraser-coast':'Fraser Coast',
@@ -41,8 +42,8 @@ export type Camp = Properties & {
   text:string
 }
 export type Sort = 'Featured' | 'Name A–Z' | 'Most booked' | 'Lowest average'
-export type Criteria = {q:string,region:string,month:number,tags:string[],sort:Sort}
-export const initial:Criteria = {q:'',region:'',month:-1,tags:[],sort:'Featured'}
+export type Criteria = {q:string,region:string,month:number,tags:string[],sort:Sort,photos?:PhotoFilter}
+export const initial:Criteria = {q:'',region:'',month:-1,tags:[],sort:'Featured',photos:''}
 export const groups:Record<string,string[]> = {
   '2WD access':['access-2wd'], '4WD access':['access-4wd','access-4wd-high-clearance'],
   'Walk-in':['access-walk-in'], Boat:['access-boat'], 'Wheelchair access':['wheelchair-access'],
@@ -95,7 +96,7 @@ export function formatMonth(ym:string) {
 }
 export function matches(camp:Camp, criteria:Criteria) {
   const {q,region,tags}=criteria
-  return (!region || camp.regions.includes(region)) && normalise(q).split(' ').every(t=>camp.text.includes(t))
+  return matchesPhotos(camp,criteria.photos) && (!region || camp.regions.includes(region)) && normalise(q).split(' ').every(t=>camp.text.includes(t))
     && tags.every(t=>groups[t].some(k=>camp.access.includes(k)||camp.facilities.includes(k)))
 }
 // Keep null and zero-coverage months out of low-demand rankings.

@@ -90,7 +90,7 @@ function WeekChart({camp,trip}:{camp:Camp,trip:Trip}){
   </div>
 }
 
-function Comparison({camp,trip,update,open,saved,toggle}:{camp:Camp}&Pick<Props,'trip'|'update'|'open'|'saved'|'toggle'>){
+function Comparison({camp,trip,update,open,saved,toggle,criteria}:{camp:Camp}&Pick<Props,'criteria'|'trip'|'update'|'open'|'saved'|'toggle'>){
   const info=assess(camp,trip.start,trip.end)
   const alt=quieter(camp,trip.start,trip.end)
   const stats=camp.stats
@@ -100,7 +100,7 @@ function Comparison({camp,trip,update,open,saved,toggle}:{camp:Camp}&Pick<Props,
   const reduction=alt&&info.weekdayMean?Math.round(100*(1-alt.weekdayMean/info.weekdayMean)):0
   return <article className="compared">
     <div className="compare-image">
-      <Picture camp={camp}/>
+      <Picture camp={camp} campgroundFirst={criteria.photos==='campground'}/>
       <Save camp={camp} saved={saved.includes(camp.id)} toggle={toggle}/>
       <button className="circle remove" aria-label={'Remove '+camp.name+' from trip'} onClick={()=>update({ids:trip.ids.filter(id=>id!==camp.id)})}><X size={19}/></button>
     </div>
@@ -162,7 +162,7 @@ export default function Planner(props:Props){
     edit({ids:[...selection.map(v=>v.id),c.id]})
     requestAnimationFrame(()=>comparison.current?.scrollIntoView({block:'start'}))
   }
-  const active=criteria.tags.length>0||criteria.region||criteria.q||favourites
+  const active=criteria.photos||criteria.tags.length>0||criteria.region||criteria.q||favourites
   function filter(c:Partial<Criteria>){setLimit(9); change(c)}
   return <div className="planner">
     <div className="plan-hero">
@@ -224,7 +224,7 @@ export default function Planner(props:Props){
         {!matchesList.length&&<div className="empty"><Tent size={32}/><h3>{favourites?'No more saved places match':'No matching campgrounds'}</h3><button className="outline" onClick={()=>{filter(initial);setFavourites(false)}}>Browse all campgrounds</button></div>}
         <div className="cards">
           {matchesList.slice(0,limit).map(({camp,info})=><article key={camp.id} className="option-card">
-            <Picture camp={camp}/><Save camp={camp} saved={saved.includes(camp.id)} toggle={toggle}/>
+            <Picture camp={camp} campgroundFirst={criteria.photos==='campground'}/><Save camp={camp} saved={saved.includes(camp.id)} toggle={toggle}/>
             <h3><button onClick={()=>open(camp.id)}>{shortName(camp)}</button></h3>
             <p>{camp.park}</p>
             <div className="option-actions"><span><ChartNoAxesColumn size={18}/>{info.weekdayMean===null?'Limited history':formatMean(info.weekdayMean)+' per night'}</span>

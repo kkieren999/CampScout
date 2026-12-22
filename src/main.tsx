@@ -2,6 +2,7 @@ import {useEffect, useState, useMemo, useRef, lazy, Suspense} from 'react'
 import {createRoot} from 'react-dom/client'
 import {CalendarRange, Compass, Heart, Map as MapIcon, MapPin, SearchX, X, ChevronDown} from 'lucide-react'
 import {Card,Choice} from './common'
+import {photoFilters} from './photos'
 import {Filters,Region,SearchBar} from './filters'
 import {initial,loadData,select,regions,groups,months,type Criteria,type Sort} from './data'
 import {Profile,Sources} from './detail'
@@ -39,9 +40,11 @@ function route(){
   const itinerary=path==='/trips'?'all':path.match(/^\/trips\/([a-z0-9-]+)$/)?.[1]??(camp?query.get('book')??'':'')
   const page=itinerary?'saved':(camp?query.get('from'):path.slice(1))
   const region=query.get('region')??''
+  const photos=query.get('photos')
   const month=Number(query.get('month'))-1
   const sort=query.get('sort') as Sort
   const criteria:Criteria={
+    photos:photos==='gallery'||photos==='campground'?photos:'',
     region:Object.hasOwn(regions,region)?region:'',
     tags:query.getAll('tag').filter(t=>Object.hasOwn(groups,t)),
     month:Number.isInteger(month)&&month>=0&&month<12?month:-1,q:query.get('q')??'',
@@ -54,6 +57,7 @@ function route(){
 function href({page,book,camp,criteria:c,trip,focus}:ReturnType<typeof route>) {
   const p=new URLSearchParams()
   if(camp && page!=='discover')p.set('from',page)
+  if(c.photos)p.set('photos',c.photos)
   if(c.region)p.set('region',c.region)
   if(c.q)p.set('q',c.q)
   if(c.month>=0)p.set('month',String(c.month+1))
@@ -155,7 +159,7 @@ function App(){
   }
   const open=(id:string)=>go({...view,camp:id})
   const close=()=>history.state?.profile?history.back():go({...view,camp:''},true)
-  const searchActive=criteria.q||criteria.tags.length||criteria.region||criteria.month!==-1
+  const searchActive=criteria.photos||criteria.q||criteria.tags.length||criteria.region||criteria.month!==-1
   const search=<SearchBar {...{criteria,change}} submit={()=>{top.current?.scrollIntoView({behavior:'smooth'})}}/>
   const heading=<div className="heading">
     <h2>{savedOnly?'Saved campgrounds':map||searchActive?'Campgrounds':'Explore campgrounds'}
@@ -174,7 +178,7 @@ function App(){
           <><SearchX size={38}/><h3>No matches found</h3><p>Try a different place or fewer filters.</p>
           <button className="primary" onClick={()=>change(initial)}>Clear search and filters</button></>}
       </div>:
-      <div className="cards">{results.slice(0,limit).map(c=><Card key={c.id} camp={c} saved={saved.includes(c.id)} toggle={toggle} open={open} month={criteria.month}/>)}</div>}
+      <div className="cards">{results.slice(0,limit).map(c=><Card key={c.id} campgroundFirst={criteria.photos==='campground'} camp={c} saved={saved.includes(c.id)} toggle={toggle} open={open} month={criteria.month}/>)}</div>}
     {results.length>limit&&<div className="more"><button className="outline" onClick={()=>setLimit(limit+12)}>Show more <ChevronDown size={18}/></button></div>}
   </>
   return <>
@@ -208,6 +212,7 @@ function App(){
           {criteria.q&&<button onClick={()=>change({q:''})}>{criteria.q}<X size={15}/></button>}
           {criteria.region&&<button onClick={()=>change({region:''})}><MapPin size={15}/>{regions[criteria.region]}<X size={15}/></button>}
           {criteria.month!==-1&&<button onClick={()=>change({month:-1})}>{months[criteria.month]} averages<X size={15}/></button>}
+          {criteria.photos&&<button onClick={()=>change({photos:''})}>{photoFilters[criteria.photos]}<X size={15}/></button>}
           {criteria.tags.map(t=><button key={t} onClick={()=>change({tags:criteria.tags.filter(v=>v!==t)})}>{t}<X size={15}/></button>)}
           <button className="under" onClick={()=>change(initial)}>Clear all</button>
         </div>}
@@ -224,7 +229,7 @@ function App(){
       {data?.span} · Historical bookings only. Check current availability with the park.</p>
       <button className="under" onClick={()=>setInfo(true)}>Data and photo credits</button>
     </div></footer>
-    {current&&data&&<Profile key={current.id} camp={current} saved={saved.includes(current.id)} toggle={toggle} span={data.span} month={criteria.month} close={close} onMap={()=>navigate('map',current.id)}
+    {current&&data&&<Profile key={current.id} campgroundFirst={criteria.photos==='campground'} camp={current} saved={saved.includes(current.id)} toggle={toggle} span={data.span} month={criteria.month} close={close} onMap={()=>navigate('map',current.id)}
       planLabel={trip.ids.includes(current.id)?'View in trip':trip.ids.length===3?'Manage trip':'Add to trip'}
       onPlan={()=>planning && trip.ids.includes(current.id)?close():navigate('plan','',current.id)}/>}
     {camp&&data&&!current&&<div className="invalid" role="alert">Campground no longer listed. <button className="under" onClick={close}>Dismiss</button></div>}

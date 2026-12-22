@@ -18,7 +18,29 @@ npm run dev
 - Choosing a month changes historical figures on cards and preselects that month on profiles. “Lowest average” ranks by people booked per night, using the selected calendar month or an equally weighted mean of the 12 calendar months. Sparse histories and zero-coverage months sort last. “Most booked” uses total person-nights for the full period. Featured results show one campground from each matching park before repeats.
 - Discovery and map filters travel in the URL. Saved IDs use browser-local storage. Private browsing or clearing site data may remove them. Map tiles load from OpenStreetMap and a [local overview](public/map/README.txt) provides geographic context when tiles fail.
 - Direct reservations are handled by official services. Eight featured links are verified from Queensland Parks pages in this snapshot. All other entries use the corresponding official campground page. A permit area can cover multiple camps.
-- [Photo credits](src/credits.json) include authors, source pages and licences. Images are resized, converted to WebP and cropped for display, with each version retained under the linked licence. Photos show park or regional scenery. Labelled artwork fills remaining gaps. The hero is an original AI-generated illustration. [Browser software and fonts](public/licences.txt) and [map credits](public/map/README.txt) have separate licences.
+- [Photo credits](src/credits.json) include authors, source pages and licences. Images are resized, converted to WebP and cropped for display, with each version retained under the linked licence. Photo labels distinguish the campground from nearby features, park scenery and the wider region. Labelled artwork fills remaining gaps. The hero is an original AI-generated illustration. [Browser software and fonts](public/licences.txt) and [map credits](public/map/README.txt) have separate licences.
+
+## Phase 6 · Campground photography
+
+[Photo galleries](https://campscout-queensland.racingelm2048.chatgpt.site/#/discover?photos=gallery) shows listings with at least two matched pictures. Choose **Filters → Campground photos** for [on-site pictures first](https://campscout-queensland.racingelm2048.chatgpt.site/#/discover?photos=campground). This release has 116 credited photographs, 208 galleries and 11 photographs taken at nine camping areas. Several show wildlife or the view from camp, and some are historical. Check the caption and date before relying on a photo for planning. The Whitehaven picture gives the original upload year. Information on photographed signs may be out of date.
+
+- Swipe, drag or use the arrows to browse. Select a photo for the fullscreen viewer. Use the thumbnails, left and right keys, Home or End to navigate. Escape returns to the selected image on the card. Select the campground name for its profile.
+- Each image in the [catalogue](src/credits.json) has an author, caption, original file page and licence. The viewer links to the source and terms. All images are local WebP files, and the gallery loads neighbouring photos as you interact. The site records no photo browsing history.
+- [Matching](src/photos.ts) uses reviewed directory IDs. `campIds` identifies the actual campground, `nearbyIds` locates nearby features, and `parkIds` provides park context. When none match, a labelled regional image or illustration can fill the card. Those fallbacks do not create galleries.
+
+### Finding more campground photographs
+
+The [review tool](scripts/photo_candidates.py) lists the 50 most booked listings without an on-site image, using permit-area person-nights. Shared areas may tie. It supplies links to Commons searches and can fetch metadata for a single location. It never imports results into the app.
+
+```sh
+python3 scripts/photo_candidates.py
+python3 scripts/photo_candidates.py --camp 222578
+python3 scripts/photo_candidates.py --camp 204299 --category 'Inskip, Queensland'
+```
+
+The first command works offline. Use `--term` to refine a search, or `--category` to retrieve files in a known Commons category without the text search service. A result is only a candidate. Check the original page, author, terms, date and actual depicted location before publishing. Preserve the linked licence, including ShareAlike where applicable. Queensland Parks' [general copyright notice](https://www.detsi.qld.gov.au/help/legal/copyright) excludes images. Obtain separate rights before reusing those photos.
+
+Add reviewed WebP files to `public/images` and their credits under the matching key. Include a `dateLabel` for on-site images. Keep source downloads in the ignored cache. Run both test suites and the web build before release.
 
 ## Trip planner
 

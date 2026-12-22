@@ -22,9 +22,9 @@
 .trip-tile .picture{aspect-ratio:1.95;border-radius:17px}
 .missing-picture{display:grid;place-items:center;color:var(--green)}
 .trip-tile h2{font-size:1.3rem;margin:15px 0 8px;overflow-wrap:anywhere}
-.trip-tile button,.stop-copy button{text-align:left;display:block;letter-spacing:inherit;font-weight:inherit;color:var(--dark)}
-.trip-tile button:after{content:"";position:absolute;inset:0;border-radius:17px}
-.trip-tile:hover button,.stop-copy button:hover{color:var(--green);text-decoration:underline}
+.trip-tile h2 button,.stop-copy button{text-align:left;display:block;letter-spacing:inherit;font-weight:inherit;color:var(--dark)}
+.trip-tile h2 button:after{content:"";position:absolute;inset:0;border-radius:17px}
+.trip-tile:hover h2 button,.stop-copy button:hover{color:var(--green);text-decoration:underline}
 .trip-tile p,.tile-status{font-size:.94rem;color:var(--muted);margin:2px 0;gap:7px}
 .tile-status{color:var(--green);font-weight:650;border-top:1px solid #e3ebe6;padding:13px 0;margin-top:12px}
 .tile-status svg:last-child{margin-left:auto}

@@ -45,10 +45,10 @@ function Chart({data,month,span}:{data:HistoryStats,month:number,span:string}) {
     <p className="muted">Bookings recorded in {data.active_months} months from {formatMonth(data.first_month)} to {formatMonth(data.last_month)}. Averages include days without bookings. Closures and changes in reporting can reduce these figures.</p>
   </section>
 }
-export function Profile({camp,month,span,close,onMap,onPlan,planLabel,...save}:SaveProps & {month:number,span:string,close:()=>void,onMap:()=>void,onPlan:()=>void,planLabel:string}) {
+export function Profile({camp,month,span,close,onMap,onPlan,planLabel,campgroundFirst,...save}:SaveProps & {campgroundFirst:boolean,month:number,span:string,close:()=>void,onMap:()=>void,onPlan:()=>void,planLabel:string}) {
   const [all,setAll]=useState(false)
   return <Dialog title={camp.name} wide close={close}>
-    <Picture camp={camp} full/>
+    <Picture camp={camp} full campgroundFirst={campgroundFirst}/>
     <Save camp={camp} {...save}/>
     <div className="profile">
       <p className="location"><MapPin size={17}/>{camp.regions.map(r=>regions[r]).join(' · ') || 'Queensland'}</p>
@@ -94,7 +94,7 @@ export function Sources({span,close}:{span:string,close:()=>void}) {
     <p>Descriptions © <a href="https://www.detsi.qld.gov.au/help/legal/copyright">State of Queensland (Department of the Environment, Tourism, Science and Innovation)</a> 2017–2026, CC BY 4.0. Some descriptions shortened.</p>
     <p>Maps use <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> and <a href="./map/README.txt">Natural Earth and Leaflet</a>. <a href="./licences.txt">Font and software licences</a>. Your shortlist, saved itineraries, packing lists and notes stay in this browser. Clearing site data removes them. A shared trip link contains dates and campground IDs only.</p>
     <h3>Photography</h3>
-    <p>The cover is an AI-generated Queensland camping illustration. Photos show the park or indicated region and may be cropped and resized. Each remains under its linked licence.</p>
+    <p>The cover is an AI-generated Queensland camping illustration. Campground photos were taken at the camping area. Nearby, park and regional views show the surrounding landscape. Older photos may show conditions that have changed. Open a photo for its caption and credit. Photos are resized, converted to WebP and cropped on cards. Each remains under its linked licence.</p>
     {Object.entries(credits).map(([key,info])=><div key={key} className="credit">
       <img loading="lazy" alt="" src={'./images/'+key+'.webp'}/>
       <div><a href={info.source} target="_blank" rel="noreferrer">{info.title}</a> · {info.artist} · <a href={info.licenseUrl} target="_blank" rel="noreferrer">{info.license}</a></div>

@@ -97,7 +97,7 @@ function TripPage({t,camps,save,visit,edit,remove,temporary,open}:TripsProps&{t:
         {t.stops.map((s,i)=>{
           const c=camps.find(c=>c.id===s.campId)
           return <article className="book-stop" key={i}>
-            {c?<Picture camp={c}/>:<div className="picture missing-picture"><Tent/></div>}
+            {c?<Picture camp={c} small/>:<div className="picture missing-picture"><Tent/></div>}
             <div className="stop-copy">
               <p>{dayText(s.start)} · {stayText(nights(s.start,s.end))}</p>
               {c?<><h3><button onClick={()=>open(c.id)}>{campName(c)}</button></h3>
