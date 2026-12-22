@@ -43,6 +43,14 @@ Go to [Saved trips](https://campscout-queensland.racingelm2048.chatgpt.site/#/tr
 
 Named itineraries keep their original dates even after the trip. Each is stored under a separate browser-local key starting with `campscout:itinerary:v1:`. An itinerary URL contains a local identifier and only opens the saved details on that browser. The existing **Share trip** link in the planner still shares only proposed dates and campground IDs. Other people using the same browser profile can see your saved trips and notes. Clearing site data removes them.
 
+## Queensland park alerts
+
+CampScout adapts the [Queensland Parks alerts](https://parks.qld.gov.au/park-alerts) listing. © State of Queensland (Department of the Environment, Tourism, Science and Innovation), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [importer](scripts/park_alerts.py) keeps notice IDs, titles, categories, effective periods and affected parks. It converts recognised periods to inclusive calendar dates and preserves the original wording. Publication dates are separate from dates of effect.
+
+Run `python3 scripts/park_alerts.py` to refresh the [bundled snapshot](public/conditions/park-alerts.json) before a release. The importer requests the statewide listing once. Unexpected structure, duplicate IDs, inconsistent counts or an empty listing stop publication and leave the previous file intact.
+
+The [park alerts workflow](.github/workflows/park-alerts.yml) is scheduled hourly at 23 minutes past the hour in UTC. It also runs on importer or workflow changes on main and can be started manually from Actions. It publishes only the validated JSON on the [park-alerts branch](https://github.com/kkieren999/CampScout/tree/park-alerts), leaving the application and release snapshot on main unchanged. The repository must be public for unauthenticated feed access and the workflow needs permission to write that branch. Check the last successful run and the JSON collection time if updates stop. Hosting updates remain a separate step.
+
 ## Data foundations
 
 The directory, historical statistics and Python importer can be used independently of the web app.

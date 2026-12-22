@@ -1,0 +1,44 @@
+name: Refresh park alerts
+
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/park_alerts.py
+      - .github/workflows/park-alerts.yml
+
+concurrency: campscout-park-alerts
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - name: Check parser and collect Queensland Parks notices
+        run: |
+          python3 -m unittest tests.test_park_alerts
+          python3 scripts/park_alerts.py
+      - name: Publish only the validated feed on its own branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          ref=refs/heads/park-alerts
+          parent=()
+          if [[ -n "$(git ls-remote origin "$ref")" ]]; then
+            git fetch --depth=1 --no-tags origin "$ref"
+            test "$(git ls-tree -r --name-only FETCH_HEAD)" = "park-alerts.json"
+            parent=(-p FETCH_HEAD)
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          blob=$(git hash-object -w public/conditions/park-alerts.json)
+          tree=$(printf '100644 blob %s\tpark-alerts.json\n' "$blob" | git mktree)
+          commit=$(git commit-tree "$tree" "${parent[@]}" -m 'Update Queensland Parks notices')
+          git push origin "$commit:$ref"
