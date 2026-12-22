@@ -7,3 +7,9 @@ raw/
 __pycache__/
 *.py[cod]
 .DS_Store
+
+# Web app
+node_modules/
+dist/
+.sites-runtime/
+/generated_images/

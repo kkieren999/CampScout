@@ -1,0 +1,2074 @@
+{
+  "151294": {
+    "description": "Wongi Waterholes camping area features camping amongst the eucalypt forest near the edges of the Wongi waterholes. Simply relax by the waterholes observing the abundant wildlife.",
+    "booking": null
+  },
+  "151302": {
+    "description": "Jaxut camping area is set beside the creek in an open area.",
+    "booking": null
+  },
+  "152671": {
+    "description": "Listen to the waves lapping on the shore at this secluded pebbly beachside camp. Facilities are not provided.",
+    "booking": null
+  },
+  "152702": {
+    "description": "Looking for a challenge! If you are well prepared, fit and experienced hike-in or cycle-in to Bloodwood camping area nestled amongst old bloodwoods on top of a ridge located 19.1km along the Conway Range trail.",
+    "booking": null
+  },
+  "152719": {
+    "description": "Pitch your tent and sleep under a blaze of stars at this forested camping area set beside Neurum Creek.",
+    "booking": null
+  },
+  "152750": {
+    "description": "Hedleys camping area features a sheltered camping area on the edge of Great Sandy Strait.",
+    "booking": null
+  },
+  "152764": {
+    "description": "Log Dump camping area features creek-side camping on the banks of Kauri Creek. A popular creek fishing spot.",
+    "booking": null
+  },
+  "152773": {
+    "description": "This is a small peaceful camping node on the western side of the 4WD Loop Road, a place to enjoy the early morning songs of the local birdlife.",
+    "booking": null
+  },
+  "154006": {
+    "description": "Rungulla camping area has 3 separate and partially shady sites close to the Gilbert or the Percy River.",
+    "booking": null
+  },
+  "154027": {
+    "description": "No. 3 Bore camping area is a flat open area surrounded by mulga scrub.",
+    "booking": null
+  },
+  "154070": {
+    "description": "Recharge after a day on the K'gari Great Walk and marvel at the panoramic views from the nearby lookout.",
+    "booking": null
+  },
+  "154105": {
+    "description": "The Fern Flat camping area is a small peaceful camping area situated nestled in the forest near Broken River, where you may be able to spot a platypus.",
+    "booking": null
+  },
+  "154111": {
+    "description": "After a day on your feet, relax and recuperate beside a shady freshwater aquifer that is alive with the calls of birds and frogs.",
+    "booking": null
+  },
+  "154125": {
+    "description": "Cedar Bay camping area features a quiet and remote area amid coastal vegetation.",
+    "booking": null
+  },
+  "154176": {
+    "description": "Nestled along the eastern bank of Teemburra Creek, Mia Mia bush camping area is the peaceful place to immerse yourself in the sights and sounds of the forest.",
+    "booking": null
+  },
+  "154206": {
+    "description": "The camping area features a large, open grassy area adjacent to the Bicentennial National Trail.",
+    "booking": null
+  },
+  "154232": {
+    "description": "Monks Tank camping area features open bush camping sites hidden in mulga woodlands approximately 26km from the park entrance. Awaken to an early morning chorus of outback birds.",
+    "booking": null
+  },
+  "154276": {
+    "description": "Wairuna camping area has 3 separate and partially shady sites besides the Burdekin River.",
+    "booking": null
+  },
+  "154297": {
+    "description": "Surrounded by dramatic ridgelines and not far from the creek, Glen Rock camping area offers small groups shade and seclusion, and large groups an open grassy area.",
+    "booking": null
+  },
+  "154351": {
+    "description": "Escape the crowds, embrace the solitude, drink in the ocean views and relish the island's fantastic beach fishing.",
+    "booking": null
+  },
+  "154383": {
+    "description": "Kalpowar camping area features a tranquil bush setting beside Crane Creek. The open grassy camp sites are suitable for families and large groups.",
+    "booking": null
+  },
+  "154407": {
+    "description": "Spend the night in the historic Illinbah clearing located in open forest beside the upper reaches of the Coomera River.",
+    "booking": "https://book.parks.qld.gov.au/illinbah-bush-camp"
+  },
+  "154424": {
+    "description": "Peach Trees camping area features an open forest setting beside Yabba Creek.",
+    "booking": null
+  },
+  "154454": {
+    "description": "This secluded beachfront camping area is nestled in a grove of Moreton Bay Ash and has stunning ocean views and superb sunsets.",
+    "booking": null
+  },
+  "154478": {
+    "description": "The camping area features a large, open grassy area with vehicle access to sites.",
+    "booking": null
+  },
+  "154486": {
+    "description": "Nestled under towering hoop pines, this waterfront camping area overlooks the dam wall and has beautiful lake views.",
+    "booking": null
+  },
+  "154490": {
+    "description": "This quiet retreat has great ocean views and protected bay waters for terrific fishing, boating and kayaking.",
+    "booking": null
+  },
+  "154505": {
+    "description": "Escape the crowds and settle into this quiet retreat, with endless views across the ocean and along the striking coastline.",
+    "booking": null
+  },
+  "154521": {
+    "description": "The Beilba bush camping area features a shady open wooded bush camping area with views over a rocky gorge.",
+    "booking": null
+  },
+  "155587": {
+    "description": "Canoe, kayak or fish from this magnificent camping area before falling asleep to the gentle sound of lapping waves.",
+    "booking": null
+  },
+  "155597": {
+    "description": "Five Rocks camping area is surrounded by coastal woodland with access to a vehicle-free beach, explore the rugged headland of this area.",
+    "booking": null
+  },
+  "155618": {
+    "description": "Hike-in or cycle-in to Repulse Creek camping area located along the Conway Range trail and spend a night sleeping in the rainforest. Relax by Repulse Creek, a short walk from the camping area.",
+    "booking": null
+  },
+  "155664": {
+    "description": "The Wongai camping area has an abundance of shady wongai trees and is bound by tidal creeks.",
+    "booking": null
+  },
+  "155669": {
+    "description": "The Beach camping area can be reached by high clearance 4WD vehicles only and is suitable for tent camping beside your car on the beach.",
+    "booking": null
+  },
+  "155697": {
+    "description": "Enjoy beach sunsets and shoreline fishing at this easy-to-get-to camping area on Platypus Bay.",
+    "booking": null
+  },
+  "155726": {
+    "description": "Take a refreshing dip in beautiful Boorangoora (Lake McKenzie) and enjoy the peace this walkers’ camp offers after a long day’s hike.",
+    "booking": "https://book.parks.qld.gov.au/kgari-fraser-island-great-walk"
+  },
+  "155730": {
+    "description": "With superb views and brilliant fishing and boating, you are sure to enjoy the peace and tranquillity of this secluded camping area.",
+    "booking": null
+  },
+  "155753": {
+    "description": "This small, peaceful camping area has stunning ocean views that are best enjoyed on a leisurely sunset beach stroll.",
+    "booking": null
+  },
+  "155783": {
+    "description": "Kings Dam camping area features open woodland adjacent to waterhole.",
+    "booking": null
+  },
+  "155787": {
+    "description": "Pump Hole bush camping area is located in a shady area beside waterholes along the Paroo River, where you can go swimming, fishing, canoeing, birdwatching and bushwalking.",
+    "booking": null
+  },
+  "155830": {
+    "description": "Situated along a high mountain ridge, Denham Range camping area offers cool breezes and views across the vast landscape of the Brigalow Belt bioregion.",
+    "booking": null
+  },
+  "155864": {
+    "description": "Ungowa camping area is located in the south-western coastline of K'gari.",
+    "booking": null
+  },
+  "155868": {
+    "description": "Forestry bush camp is a shaded area located on the bank of Cronan Creek near the base of Mount Barney located on Map Sheet: Mt Lindesay 9441-31, Grid Reference: 718 698.",
+    "booking": null
+  },
+  "155905": {
+    "description": "You’ll be glad to arrive at this peaceful lakeside camping area after a long day on the K'gari Great Walk.",
+    "booking": null
+  },
+  "155935": {
+    "description": "Load up the boat and escape the crowds at your own secluded camp site on the banks of Lake Tinaroo.",
+    "booking": null
+  },
+  "155958": {
+    "description": "Camp in the forest beside Neurum Creek and enjoy camp fires, bushwalking, 4WD adventures and refreshing creek swims.",
+    "booking": null
+  },
+  "155992": {
+    "description": "The Meadow camping area is close to the boat ramp set back from the beachfront and can be reached by high clearance 4WD vehicles only.",
+    "booking": null
+  },
+  "156004": {
+    "description": "Burbank bush camp is a shaded area located on the bank of Cronan Creek near the base of Mount Barney located on Map Sheet: Mt Lindesay 9441-13, Grid Reference: 725 696.",
+    "booking": null
+  },
+  "156008": {
+    "description": "The camping area features an open grassy space with tall Hoop Pines dominating the surrounding forest.",
+    "booking": null
+  },
+  "156016": {
+    "description": "Rainforest camp site with a nearby lookout featuring uninterrupted views towards stunning Mount Warning and the Tweed River coast.",
+    "booking": null
+  },
+  "156034": {
+    "description": "Set up camp beside Dalrymple Creek and be woken in the morning by a melodious chorus of bell miners.",
+    "booking": null
+  },
+  "156054": {
+    "description": "Situated in an open grassy clearing surrounded by tall trees near a calm section of Broken River, the Diggings camping area is a tranquil place to set up camp.",
+    "booking": null
+  },
+  "156065": {
+    "description": "Sleep under the stars in this idyllic camping spot near The Broadwater—a large, permanent waterhole and wildlife haven.",
+    "booking": null
+  },
+  "156071": {
+    "description": "Access to scenic walks and brilliant beach fishing make this sheltered and well-equipped camping area a great place to stay.",
+    "booking": null
+  },
+  "156083": {
+    "description": "Nestled next to Broken River (where you may be able to spot a platypus), the Broken River camping area is set in open bushland adjacent to farmland.",
+    "booking": null
+  },
+  "156090": {
+    "description": "From this centrally-located lakeside camping area you can spend the day on the water or explore the featured-packed surrounding landscape.",
+    "booking": null
+  },
+  "156095": {
+    "description": "Go birdwatching, fishing or just enjoy a campfire under a star-lit sky in this peaceful, remote camp just 200m from the beach.",
+    "booking": null
+  },
+  "156103": {
+    "description": "Speewah camping area features an open grassy area fringed by rainforest trees, near the Speewah trailhead for the Barron Gorge National Park long-distance walking network.",
+    "booking": null
+  },
+  "156118": {
+    "description": "Spend a night under the stars at this bush camping retreat, perfect for keen fishers and sea-trail paddlers.",
+    "booking": null
+  },
+  "156132": {
+    "description": "Explore the park from your camp in this large, open area against a backdrop of rolling hills, forests and pine plantations.",
+    "booking": null
+  },
+  "156158": {
+    "description": "Upper Stony camping area is an open grassy area surrounded by pine forest plantation.",
+    "booking": null
+  },
+  "156162": {
+    "description": "Range View camping area is a dry grassy camping area with lemon scented gums dominating the surrounds.",
+    "booking": null
+  },
+  "156168": {
+    "description": "Remote and scenic, this bush camp is perfect for adventurous paddlers on the Eurimbula sea trail and boaties keen for a fishing escape.",
+    "booking": null
+  },
+  "156175": {
+    "description": "Set up camp in this peaceful camping area that has stunning lake and forest views and rich birdlife.",
+    "booking": null
+  },
+  "156192": {
+    "description": "Camp under the shade of a coolabah tree at this quiet, secluded retreat along the banks of Whistling Duck Creek.",
+    "booking": null
+  },
+  "156251": {
+    "description": "Rest and recharge after a day of walking at this well-equipped camping area nestled in shady forest and alive with birdsong.",
+    "booking": null
+  },
+  "156273": {
+    "description": "The Palms camping area features open woodland adjacent to waterhole on Melaleuca Creek.",
+    "booking": null
+  },
+  "156287": {
+    "description": "After a day exploring the Southern Lakes scenic drive, camp beside what is reputedly the largest perched lake in the world.",
+    "booking": null
+  },
+  "156308": {
+    "description": "Set up camp nestled behind the foredunes at the mouth of creek and on the western beach of the island.",
+    "booking": null
+  },
+  "156327": {
+    "description": "The Starkvale camping area is located in a forest setting, close to walking tracks approximately 2km south-east of Robinson Gorge lookout.",
+    "booking": null
+  },
+  "156336": {
+    "description": "Enjoy the gentle breezes and solitude of this picturesque creek-side camping area with sprawling coastal and ocean views.",
+    "booking": null
+  },
+  "156346": {
+    "description": "Enjoy peace and tranquillity in the heart of Currawinya National Park. Myninya camping area is ideal for bird watching, photography, and bushwalking.",
+    "booking": null
+  },
+  "156390": {
+    "description": "Camp in a wide-open space near Emu Swamp, a fantastic location for viewing wildlife.",
+    "booking": null
+  },
+  "156442": {
+    "description": "Camp beside the creek among red cedars and bunya pines and enjoy walks through rainforest and open eucalypt forest.",
+    "booking": null
+  },
+  "157068": {
+    "description": "Sitting on a secluded beach in Bustard Bay, this low-key camping area is the perfect boating and fishing retreat.",
+    "booking": null
+  },
+  "157080": {
+    "description": "The Bartle Frere trail camping areas include rainforest, camping beside creeks and fabulous views over Innisfail and the undulating Atherton Tableland.",
+    "booking": null
+  },
+  "157092": {
+    "description": "Set up camp in the shade of cool rainforest, with a musical backdrop of birdsong, and discover the story of historic Cooks Hut.",
+    "booking": null
+  },
+  "157108": {
+    "description": "Dundubara camping area features a large, formal fenced camping area with a variety of sites to choose from and access to walks and other attractions.",
+    "booking": null
+  },
+  "157141": {
+    "description": "This sheltered beach-side camping area is all about stunning ocean views, magical sunrises and plenty of privacy.",
+    "booking": null
+  },
+  "157159": {
+    "description": "This grassy and peaceful camping area, nestled by Dalrymple Creek, is a haven for birds and other animals.",
+    "booking": null
+  },
+  "157221": {
+    "description": "Stunning Banshee Bay combines the three Bs—bush camping, boating and beach. Together, they make the perfect escape.",
+    "booking": null
+  },
+  "157233": {
+    "description": "This intimate and idyllic camping area is a great spot to base yourself while you explore the east coast of the island.",
+    "booking": null
+  },
+  "157246": {
+    "description": "This forest is a major supplier of cypress pine—so expect to see logging trucks. The state forest is known for providing good fishing opportunities after rains and is a haven for wildlife watchers.",
+    "booking": null
+  },
+  "157255": {
+    "description": "Enjoy the tranquillity in this cool retreat beside Carnarvon Creek with a scenic backdrop of sheer sandstone cliffs.",
+    "booking": null
+  },
+  "157262": {
+    "description": "Princess Hills camping area features separate shady camp sites in open woodland on the banks of the Herbert River.",
+    "booking": null
+  },
+  "157269": {
+    "description": "Murray Falls camping area features a large, open, grassy camping area with shady trees. At night, fall asleep to the roar of the falls.",
+    "booking": null
+  },
+  "157323": {
+    "description": "With great fishing and a lovely stretch of beach, this camping area is an ideal spot to stay for a night or two.",
+    "booking": null
+  },
+  "157357": {
+    "description": "Granite camping area has shady beach-front vegetation and is bound by a tidal creek and the rocky tip of Cape Melville.",
+    "booking": null
+  },
+  "157370": {
+    "description": "Isla Gorge camping area features an open woodland setting beside sandstone gorge.",
+    "booking": null
+  },
+  "157386": {
+    "description": "Castle Tower bush camping area is set in tranquil bush surrounds.",
+    "booking": null
+  },
+  "157404": {
+    "description": "The Boat Ramp camping area is located adjacent to the boat ramps and promontory, and can be reached by high clearance 4WD vehicles only.",
+    "booking": null
+  },
+  "157429": {
+    "description": "Spend a night deep in the southern Lamington rainforest and close to the site of the 1937 Stinson Airliner crash.",
+    "booking": null
+  },
+  "157433": {
+    "description": "Relax in your shady, beachside camp site and enjoying boating, fishing and walking in the surrounding parks.",
+    "booking": null
+  },
+  "157445": {
+    "description": "Camping on the northern bank of the Auburn River in open eucalypt forest.",
+    "booking": null
+  },
+  "157462": {
+    "description": "Relish the remoteness of this inland campsite fringed by wallum heath and scribbly gum woodlands, near a refreshing waterhole.",
+    "booking": null
+  },
+  "157470": {
+    "description": "Joey Lees camping area is located in a shady, secluded bush camping overlooking a scenic beach.",
+    "booking": null
+  },
+  "157474": {
+    "description": "Relax and recharge at this peaceful camp, where bird calls fill the air and tranquil Lake Garawongera beckons.",
+    "booking": null
+  },
+  "157494": {
+    "description": "Camp next to a waterhole among fringes of wallum heath and scribbly gum woodland, and enjoy a truly remote bush camping experience.",
+    "booking": null
+  },
+  "157505": {
+    "description": "Mount Walsh National Park camping is walk-in, bush camping only.",
+    "booking": null
+  },
+  "157522": {
+    "description": "Platypus Bay camping area is located in a designated area near a stone causeway.",
+    "booking": null
+  },
+  "157549": {
+    "description": "Get the family back to nature in this popular well-developed camping area with views of bunya pines emerging over the surrounding rainforest.",
+    "booking": "https://book.parks.qld.gov.au/dandabah-camping-area"
+  },
+  "157575": {
+    "description": "Camp beside serene Severn River and be entertained by a myriad of wildlife that flock to this watery haven.",
+    "booking": null
+  },
+  "157620": {
+    "description": "Wathumba camping area is set behind the foredunes, near mangroves. The camping area is located on the western side of K'gari near the mouth of Wathumba Creek.",
+    "booking": null
+  },
+  "157624": {
+    "description": "Unwind among the open forests of eucalypts and fringing melaleucas on the Upper Noosa River after a hard day's walk or paddle.",
+    "booking": null
+  },
+  "157672": {
+    "description": "Speewah camping area features an open grassy area fringed by rainforest trees, near the Speewah trailhead for the Barron Gorge National Park long-distance walking network.",
+    "booking": null
+  },
+  "157676": {
+    "description": "Pitch your tent on the edge of a peaceful grassy 'bald' with pleasant views over distant plains to the west.",
+    "booking": null
+  },
+  "157700": {
+    "description": "Situated in the upper level of Porcupine Gorge camp under a starry night sky at Pyramid camping area.",
+    "booking": null
+  },
+  "157720": {
+    "description": "If you’re looking for a truly secluded tropical island retreat, then this camping spot is just the place for you.",
+    "booking": null
+  },
+  "157724": {
+    "description": "Pitch your tent among luscious ferns at the easternmost end of one of South-East Queensland's most iconic landscape features.",
+    "booking": null
+  },
+  "157749": {
+    "description": "Lake Murphy camping area features an open area with some shady trees.",
+    "booking": null
+  },
+  "157754": {
+    "description": "Gheerulla camping area is a compact bush setting next to Gheerulla Creek.",
+    "booking": null
+  },
+  "157761": {
+    "description": "Tolderodden camping area features camping under the Moreton Bay ash trees on the banks of the Burnett River.",
+    "booking": null
+  },
+  "157766": {
+    "description": "Camp high on the ‘Rooftop of Queensland’ in the remote and beautiful landscape of the Consuelo Tableland after a strenuous day’s hike.",
+    "booking": null
+  },
+  "157775": {
+    "description": "Grimston Point camping area is located in a peaceful and secluded area on the northern side of the point approximately seven nautical miles north of Coral Sea Marina, Airlie Beach.",
+    "booking": null
+  },
+  "157779": {
+    "description": "Moonlight Dam camping area is located on the edge of Moonlight Dam—a popular place for birds to drink at dusk.",
+    "booking": null
+  },
+  "157785": {
+    "description": "Camp in a peaceful setting on the upper banks of the Burdekin River.",
+    "booking": null
+  },
+  "157791": {
+    "description": "Named after a famous Butchulla tracker, this peaceful boat-only area offers shade and shelter on the island's south-western shore.",
+    "booking": null
+  },
+  "157806": {
+    "description": "Red Rock camping area is an open grassy area surrounded by pine forest plantation.",
+    "booking": null
+  },
+  "157812": {
+    "description": "Sea kayaking camping areas provide beach access at various locations on the eastern side of Hinchinbrook Island along the coast between George Point and Ramsay Bay.",
+    "booking": null
+  },
+  "157817": {
+    "description": "Wake from a blissful night of bush camping in this lovely island setting with sweeping views over calm water.",
+    "booking": null
+  },
+  "157830": {
+    "description": "Wongai walkers’ camp is set within tall open forest with a grass, herb and fern understorey.",
+    "booking": null
+  },
+  "157834": {
+    "description": "Pitch your tent and do as much or as little as you choose at this scenic camp beside Little Yabba Creek.",
+    "booking": null
+  },
+  "157842": {
+    "description": "Camp among the gum trees beside the creek and soak up the peace and quiet.",
+    "booking": null
+  },
+  "157879": {
+    "description": "Blencoe Falls camping area features open woodland with large group camping areas and a number of private sheltered sites along the creek.",
+    "booking": null
+  },
+  "157883": {
+    "description": "Corni Paroo Waterhole bush camping area is located in a shady area beside waterholes along the Paroo River, where you can go swimming, fishing, canoeing, birdwatching and bushwalking.",
+    "booking": null
+  },
+  "157917": {
+    "description": "Crocodile camping area is around 2km long and has shady beach-front vegetation which is bound by tidal creeks.",
+    "booking": null
+  },
+  "157933": {
+    "description": "Wúndu camping area has two separate and partially shady sites near a dramatic sandstone escarpment with views to the east.",
+    "booking": null
+  },
+  "157937": {
+    "description": "Experience a challenging remote getaway, with magnificent views, peaceful waterholes, dramatic gorges and blissful nights spent under a canopy of stars.",
+    "booking": null
+  },
+  "157946": {
+    "description": "Base yourself at this beautiful waterside camping area and spend days exploring the nearby walks, drives, lookouts and picnic areas.",
+    "booking": null
+  },
+  "157954": {
+    "description": "Red Rock Gorge camping area is a small, open area surrounded by forest.",
+    "booking": null
+  },
+  "157997": {
+    "description": "Wake with the birds after a peaceful night’s sleep surrounded by scribbly gum woodland, just a stone’s throw from the beach.",
+    "booking": null
+  },
+  "158007": {
+    "description": "Tully Gorge camping area features a large, open, grassy camping area with shady trees beside the Tully River.",
+    "booking": null
+  },
+  "158015": {
+    "description": "Nymph Island bush camping area features a sand and coral rubble island with extensive mangroves and no defined camping area. Many 3700 year old micro atolls are contained within a tidal, internal lagoon, drained by a narrow creek.",
+    "booking": null
+  },
+  "158060": {
+    "description": "These numbered multi-use camp sites are part of Baŋgurru camping area, Wallaman Falls. Set in open woodland near Stony Creek, there are 10 numbered camp sites in total.",
+    "booking": null
+  },
+  "158073": {
+    "description": "Set up your Main Range home-away-from-home at the eastern gateway to historical Spicers Gap.",
+    "booking": null
+  },
+  "158099": {
+    "description": "Home Rule track (including Granite Creek camping area) features camping along the 17km Home Rule track in a quiet and remote national park (CYPAL).",
+    "booking": null
+  },
+  "158500": {
+    "description": "Water Park Creek camping area features open-plan campsites set among pine trees and natural bushland.",
+    "booking": null
+  },
+  "158513": {
+    "description": "Roylen Bay (Goldsmith Island) camping area features medium sized camping area surrounded by natural bushland with beach access.",
+    "booking": null
+  },
+  "158517": {
+    "description": "Booloumba Creek 1 camping area offers reasonably secluded campsites within a forest setting near the creek with some sites suitable for four-wheel-drive campervans and off-road camper trailers.",
+    "booking": "https://book.parks.qld.gov.au/booloumba-creek-1-camping-area"
+  },
+  "158540": {
+    "description": "While away the days at this camping zone in the dunes on the northern-most tip of stunning K'gari.",
+    "booking": null
+  },
+  "158546": {
+    "description": "You’ll be glad to shed your pack after a day of trekking to this peaceful mountain camp site shrouded in clouds.",
+    "booking": null
+  },
+  "158552": {
+    "description": "Downey Creek camping area features a small level clearing in the rainforest, identified by a timber totem.",
+    "booking": null
+  },
+  "158564": {
+    "description": "Turtle Group (b) bush camping area features a sand and shingle cay with grasslands and small shrubs with no defined camping area.",
+    "booking": null
+  },
+  "158574": {
+    "description": "Camping area 2 is located in an open grassy area next to a brackish waterhole, in the eastern section of the park. The waterhole is a land-locked creek inundated by saltwater during spring tides.",
+    "booking": null
+  },
+  "158582": {
+    "description": "Jerry Lagoon camping area is located in the Langi Section of the park and features camping in an open woodland area beside Jerry Lagoon.",
+    "booking": null
+  },
+  "158587": {
+    "description": "High Island camping area is private boat-based camping – only one group is permitted to camp at any one time.",
+    "booking": null
+  },
+  "158629": {
+    "description": "Pandanus camping area is nestled in the foredunes with easy access to the beach.",
+    "booking": null
+  },
+  "158641": {
+    "description": "Pitch your tent near giant grasstrees and stately stringybarks on a sheltered, grassy slope with scenic views to the north-east.",
+    "booking": null
+  },
+  "158645": {
+    "description": "Glastonbury Creek camping area is an open grassy area at the base of a hill.",
+    "booking": null
+  },
+  "158667": {
+    "description": "Nuga Nuga camping area features a remote bush camping spot on the banks of Lake Nuga Nuga.",
+    "booking": null
+  },
+  "158728": {
+    "description": "Swim at Lake Garawongera, see the striking colours of Rainbow Gorge, or relax by the beach at this coastal camping zone.",
+    "booking": null
+  },
+  "158736": {
+    "description": "Camp on the shores of Pumicestone Passage at this secluded camping area, accessible only by boat, and enjoy some great fishing.",
+    "booking": null
+  },
+  "158740": {
+    "description": "Rest and rejuvenate at this peaceful, remote walkers’ camp beside a swamp, before tackling the next day’s demanding hike.",
+    "booking": null
+  },
+  "158755": {
+    "description": "This sheltered camping area is a great home base from which to explore the park and surrounding waters.",
+    "booking": null
+  },
+  "158759": {
+    "description": "Wadlow Yards camping area features open woodland near seasonal creek.",
+    "booking": null
+  },
+  "158776": {
+    "description": "Sheltered beneath towering trees, this cool site is the perfect spot to set up camp after a long day of walking.",
+    "booking": null
+  },
+  "158799": {
+    "description": "Extending along the coast between Happy Valley and Eli Creek, this camping zone is a fantastic, centrally based location.",
+    "booking": null
+  },
+  "158813": {
+    "description": "Newry Island camping area features a large, open camping area very near the beach. There is easy access to walking trails and is suitable for large groups.",
+    "booking": null
+  },
+  "158843": {
+    "description": "Opportunity abounds at this sandy, beach-side camping area, a short drive from the Hook Point barge landing.",
+    "booking": null
+  },
+  "158873": {
+    "description": "Nestle down behind the coastal dunes, sheltered from sea breezes, and enjoy fishing and birdwatching in this popular beachside escape.",
+    "booking": null
+  },
+  "158877": {
+    "description": "Base yourself at this beautiful beach-side camping area and spend a few days exploring the surrounding beaches, sandblows, walks and drives.",
+    "booking": null
+  },
+  "158902": {
+    "description": "Jourama Falls camping area is located beside Waterview Creek. This is a popular camping area and a good place for birdwatching.",
+    "booking": null
+  },
+  "158906": {
+    "description": "Camp behind the dunes on the Ocean Beach and enjoy fantastic opportunities to boat, fish and explore the Fort Bribie ruins.",
+    "booking": null
+  },
+  "158941": {
+    "description": "Eliot Falls camping area is nestled in woodland between Canal and Eliot creeks, close to the famed scenic Eliot and Twin falls, this popular camping area is an oasis for travellers.",
+    "booking": null
+  },
+  "158965": {
+    "description": "Camp in a misty, cliff-top forest at a site that has immense significance for both conservation and history.",
+    "booking": null
+  },
+  "158974": {
+    "description": "Relish a peaceful night’s sleep amongst lush lowland rainforest beside the river, and enjoy rewarding birdwatching around your camp.",
+    "booking": null
+  },
+  "158982": {
+    "description": "Mariala Rockpools camping area is adjacent to a seasonally dry sand creek bed.",
+    "booking": null
+  },
+  "159006": {
+    "description": "Freshwater camping area provides shady, sheltered sites set amongst scribbly gum woodland about 500m inland from the beach.",
+    "booking": null
+  },
+  "159020": {
+    "description": "Set up your tent in this ideally located camping area, with scattered shady trees and views to Girraween's signature peak.",
+    "booking": null
+  },
+  "159024": {
+    "description": "Hinson Creek camping area features a small level clearing in the rainforest near Hinson Creek, identified by a timber totem.",
+    "booking": null
+  },
+  "159045": {
+    "description": "Neck Bay, Shaw Island camping area rests on an old vegetated sand spit between what was once two islands, Neck Bay offers a remote camping experience. The site is a popular stopover with kayakers travelling between Mackay and Airlie Beach.",
+    "booking": null
+  },
+  "159061": {
+    "description": "Ussher Point camping area is very remote and isolated. Close to the beach and cliffs and surrounded by coastal heath vegetation.",
+    "booking": null
+  },
+  "159065": {
+    "description": "Explore the surrounding beaches, sandblows, lakes, drives and walks from this sheltered camping area nestled in coastal woodland.",
+    "booking": null
+  },
+  "159072": {
+    "description": "Kent Island is considered the best of the Barnard Island Group National Park camping areas—a great base for fishing and birdwatching.",
+    "booking": null
+  },
+  "159097": {
+    "description": "Myrtella camping area is nestled in the foredunes with easy access to the beach.",
+    "booking": null
+  },
+  "159106": {
+    "description": "Thrushton Woolshed bush camping area features bush camping beside the old Thrushton Woolshed.",
+    "booking": null
+  },
+  "159113": {
+    "description": "Camp beside Surprise Creek, and see wallaroos, red kangaroos and abundant birdlife at the permanent Bough Shed waterhole.",
+    "booking": null
+  },
+  "159138": {
+    "description": "Snapper Island camping area features peaceful bush camping, far from the bustle of the mainland and is a popular camping spot for sea kayakers. Located on the western side of the island at West Point, the nearest point to the mainland.",
+    "booking": null
+  },
+  "159145": {
+    "description": "Yanks Jetty camping area is remote, island bush camping and can be reached by boat only.",
+    "booking": null
+  },
+  "159149": {
+    "description": "Bona Bay camping area on Gloucester Island features a pleasant outlook and long sandy beach, the campground is large and shaded with ample opportunity to find secluded camping.",
+    "booking": null
+  },
+  "159161": {
+    "description": "Enjoy a cool respite immersed in shady lowland rainforest on the bank of a creek and spend many rewarding hours birdwatching.",
+    "booking": null
+  },
+  "159165": {
+    "description": "Lepidozamia remote bush camp is located on an elevated forested ridge that overlooks the Kobble Creek area.",
+    "booking": null
+  },
+  "159169": {
+    "description": "Take a journey to this large, open grassy camping area on the Severn River for a true escape to the country.",
+    "booking": null
+  },
+  "159173": {
+    "description": "Watsons Bay camping area is just behind the beach in scenic Watsons Bay. Some shade is offered by beachfront vegetation.",
+    "booking": null
+  },
+  "159195": {
+    "description": "This shady beach-side area boast stunning ocean views and is a great base to explore the island and surrounding waters.",
+    "booking": null
+  },
+  "159202": {
+    "description": "Spend the night camping in a quiet and shady forest close to popular short walks in the heart of the national park.",
+    "booking": null
+  },
+  "159220": {
+    "description": "Horseshoe Bay camping area can be reached by boat only and is suitable for tent camping.",
+    "booking": null
+  },
+  "159224": {
+    "description": "Ninian Bay camping area has shady woodland vegetation and is bound by a rocky outcrop to the west and mangroves to the east. Inland from the camping area is a swamp—large crocodiles are frequently seen here.",
+    "booking": null
+  },
+  "159242": {
+    "description": "Mount French vehicle-based camping area is close to all walking tracks, toilets and day-use area and is accessible by conventional vehicle and camper vans only—caravans and camper trailers are not suitable.",
+    "booking": null
+  },
+  "159265": {
+    "description": "Navigate past cool mountain streams to this rainforest camp site on a crest of the Darlington Range.",
+    "booking": null
+  },
+  "159269": {
+    "description": "After an exhilarating day’s walking through the highlands, relax in a lofty eucalypt forest scattered with giant cycads.",
+    "booking": null
+  },
+  "159274": {
+    "description": "Boat Port, Lindeman Island camping area was once a bay used to clean sailing vessels, this quiet campsite with sandy beaches is backed by rainforest.",
+    "booking": null
+  },
+  "159291": {
+    "description": "Pioneer Bay camping area is remote, island bush camping and can be reached by boat only.",
+    "booking": null
+  },
+  "159301": {
+    "description": "Unwind and connect with nature at this centrally located camping zone stretching between Eli Creek and The Pinnacles.",
+    "booking": null
+  },
+  "159311": {
+    "description": "If you're happy to brave the elements, this camping area will reward you with its captivating scenery.",
+    "booking": null
+  },
+  "159320": {
+    "description": "Be lulled to sleep in the tranquil setting of Dundas Road remote bush camp—an under-the-stars experience just outside Brisbane city.",
+    "booking": null
+  },
+  "159341": {
+    "description": "Booloumba Creek 4 camping area is located in an open forest setting.",
+    "booking": null
+  },
+  "159357": {
+    "description": "Booloumba Creek 3 camping area has reasonably secluded tent sites within a rainforest setting.",
+    "booking": null
+  },
+  "159365": {
+    "description": "Tallowwood walkers’ camp is set within eucalypt woodland, dominated by blackbutt (Eucalyptus pilularis), brush box (Lophostemon confertus), flooded gum (Eucalyptus grandis) and tallowwood (Eucalyptus microcorys).",
+    "booking": null
+  },
+  "159369": {
+    "description": "South Beach camping area is remote, island wilderness camping and can be reached by boat only.",
+    "booking": null
+  },
+  "159373": {
+    "description": "Paddle Bay, South Molle Island camping area features a sandy site which backs onto rainforest and overlooks Daydream Island.",
+    "booking": null
+  },
+  "159395": {
+    "description": "Wilderness Cove camping area is a remote bush camp with beach views and access for visitors with their own boats.",
+    "booking": null
+  },
+  "159400": {
+    "description": "Base yourself at this centrally-placed camping area and spend your days exploring the park.",
+    "booking": null
+  },
+  "159459": {
+    "description": "Tucked away from the wind and sun, this inland retreat is a fabulous place to spend a few days relaxing and recharging.",
+    "booking": null
+  },
+  "159470": {
+    "description": "Chong Swamp camping area is located in the Coen River Section of the park and features camping in a cleared area beside Chong Swamp.",
+    "booking": null
+  },
+  "159474": {
+    "description": "Mariala Roadside camping area is situated in mulga woodland adjacent to the Adavale-Charieville Road.",
+    "booking": null
+  },
+  "159485": {
+    "description": "Henrietta Creek camping area features a grassy camping area next to Henrietta Creek, surrounded by rainforest.",
+    "booking": null
+  },
+  "159493": {
+    "description": "For boat camping at its best, set up in this shady beach-side camping area and explore the island and surrounding waters.",
+    "booking": null
+  },
+  "159544": {
+    "description": "Spend a few days exploring and fishing around this prime camping spot at the mouth of North Zoe Creek.",
+    "booking": null
+  },
+  "159548": {
+    "description": "Fern Flat walkers’ camp is located beside Broken River in Eungella National Park, where you may be able to spot a platypus.",
+    "booking": null
+  },
+  "159552": {
+    "description": "This protected beach camping area is one of the island’s most secluded, and a paradise for water activities.",
+    "booking": null
+  },
+  "159559": {
+    "description": "Get back to basics at this peaceful hike-in remote bush camp set in sun-drenched eucalypt forest.",
+    "booking": null
+  },
+  "159595": {
+    "description": "Turtle Group (a) bush camping area features a sand and shingle cay with grasslands and small shrubs with no defined camping area.",
+    "booking": null
+  },
+  "159625": {
+    "description": "Chipps Hut camping area features beachfront camping with ocean breezes.",
+    "booking": null
+  },
+  "159632": {
+    "description": "Coconut Beach bush camping area is located on the southern end of Coconut Bay. The camping area is remote and can be accessed in good weather by boat only.",
+    "booking": null
+  },
+  "159637": {
+    "description": "Yellow Patch camping area is a secluded bush camping near a bright yellow sand blow.",
+    "booking": null
+  },
+  "159672": {
+    "description": "Cochable Creek camping area is located on the bank of Cochable Creek. It is a trailhead for Koolmoon Creek track and Cannabullen Creek track—part of the Misty Mountains wilderness tracks.",
+    "booking": null
+  },
+  "159688": {
+    "description": "The whole family will relish staying at this camping zone, stretched between Waddy Point and Ngkala Rocks on the Eastern beach.",
+    "booking": null
+  },
+  "159719": {
+    "description": "A very special place, this spectacular beach-side camping area will take your breath way.",
+    "booking": null
+  },
+  "159760": {
+    "description": "Towering forests create a cool retreat at this well-equipped island camping area that is alive with wildlife.",
+    "booking": null
+  },
+  "159776": {
+    "description": "Create your home-away-from-home in this idyllic beach camping area with endless views over stunning Palm Beach.",
+    "booking": null
+  },
+  "159803": {
+    "description": "Pitch your tent and rest beneath shady gum trees at this tranquil bush camp on the outskirts of Brisbane.",
+    "booking": null
+  },
+  "159813": {
+    "description": "Find a site that ticks all your camping boxes at this coastal camping zone close to beaches, drives, walks, lakes and picnic areas.",
+    "booking": null
+  },
+  "159829": {
+    "description": "Turtle Group (f) bush camping area features a sand and shingle cay with grasslands and small shrubs with no defined camping area.",
+    "booking": null
+  },
+  "159850": {
+    "description": "Camping area 1 is located in an open grassy area next to Bronte Creek, in the northern section of the park. Bronte Creek is a tidal saltwater creek located at the northern section of Halifax Bay Wetlands National Park.",
+    "booking": null
+  },
+  "159854": {
+    "description": "The Settlement camping area is the only camping area in Springbrook National Park.",
+    "booking": null
+  },
+  "159875": {
+    "description": "Southern Beach camping area is a remote bush camping with beach views and access for sea kayakers only.",
+    "booking": null
+  },
+  "159888": {
+    "description": "Camp among rolling sand dunes under starry outback skies on the QAA Line.",
+    "booking": null
+  },
+  "159897": {
+    "description": "Graham Range camping area is located next to the beach and surrounded by areas of coastal tall open forest and mangrove forests—Be Crocwise.",
+    "booking": null
+  },
+  "160218": {
+    "description": "Crows Nest camping area is situated amid open eucalypt woodland.",
+    "booking": null
+  },
+  "160237": {
+    "description": "Frog Buttress camping area is a small camping area set in open eucalypt forest with grassy understorey close to all walking tracks, toilets and day-use area.",
+    "booking": null
+  },
+  "160253": {
+    "description": "Walk through a continuous canopy of green on the way to this remote camp site deep in the Lamington rainforest.",
+    "booking": null
+  },
+  "160272": {
+    "description": "Perfect for an authentic retreat to nature, this sheltered walk-in camp is situated next to picturesque England Creek.",
+    "booking": null
+  },
+  "160289": {
+    "description": "Melaleuca camping area is nestled in the foredunes with easy access to the beach.",
+    "booking": null
+  },
+  "160293": {
+    "description": "Twin Lagoons 1 camping area is located in the Langi Section of the park and features camping in open woodland beside the lagoon.",
+    "booking": null
+  },
+  "160308": {
+    "description": "Spend the night at this popular campground managed by the Mackay Regional Council.",
+    "booking": null
+  },
+  "160350": {
+    "description": "Coombe Island camping area is boat-based camping—only one group is permitted to camp at any one time on the southern side of Coombe Island.",
+    "booking": null
+  },
+  "160371": {
+    "description": "Rest after a long day’s hike in this walkers’ camp near relics of Girraween's hand-crafted stone cottage and horse stables.",
+    "booking": null
+  },
+  "160375": {
+    "description": "Byra Lagoon bush camping area is an open area shaded by coolibahs and river red gums.",
+    "booking": null
+  },
+  "160380": {
+    "description": "Red Rock camping area is an open grassy area surrounded by pine forest plantation.",
+    "booking": null
+  },
+  "160384": {
+    "description": "Big Crystal Creek camping area is located beside Big Crystal Creek, in the Mount Spec section of Paluma Range National Park. This is a popular camping area and a good place for viewing native wildlife.",
+    "booking": null
+  },
+  "160415": {
+    "description": "Nebine Creek camping area is an open area shaded by coolibah trees. Located beside a billabong, this camping area is perfect for bird enthusiasts.",
+    "booking": null
+  },
+  "160436": {
+    "description": "Summer Falls walkers’ camp is located in a picturesque setting bordered by brush box (Lophostemon confertus), tallowwood (Eucalyptus microcorys) and white mahogany (Eucalyptus acmenoides).",
+    "booking": null
+  },
+  "160456": {
+    "description": "Central Station camping area is located inland from Eurong. The camping area features a large, formal, fenced camping area, set in rainforest with access to a variety of walks and information display.",
+    "booking": null
+  },
+  "160471": {
+    "description": "Set up camp high above Jam Tin Creek and spend your days fishing, exploring and soaking up the peace and solitude.",
+    "booking": null
+  },
+  "160480": {
+    "description": "Harrys camping area is set among fringes of open forest and woodland (melaleuca, allocasuarina, bloodwood and eucalypt species).",
+    "booking": null
+  },
+  "160484": {
+    "description": "Planton Island camping area features a 'deserted island' experience, with tent sites nestled within the island’s dry rainforest. While the island cannot be navigated, a small sandy beach beside the camping area is perfect for beachcombing.",
+    "booking": null
+  },
+  "160492": {
+    "description": "Thrushton Homestead bush camping area features a bush camping area beside the old Thrushton Homestead.",
+    "booking": null
+  },
+  "160496": {
+    "description": "Remote bush camping in Expedition National Park should only be undertaken by fit, experienced bushwalkers with good navigational skills and equipment.",
+    "booking": null
+  },
+  "160527": {
+    "description": "East Hope Island camping area features peaceful bush camping, far from the bustle of the mainland and is located on the western side of East Hope Island.",
+    "booking": null
+  },
+  "160538": {
+    "description": "Mango Lagoon 1 camping area is located in the Coen River Section of the park and features camping in open woodland beside Mango Lagoon.",
+    "booking": null
+  },
+  "160556": {
+    "description": "MacDonald Point camping area features beachfront camping with ocean breezes.",
+    "booking": null
+  },
+  "160566": {
+    "description": "You’ll be on the doorstep of Carnarvon Gorge when you set up camp in this well-equipped and shady camping area.",
+    "booking": "https://book.parks.qld.gov.au/carnarvon-gorge-camping-area"
+  },
+  "160581": {
+    "description": "Escape everyday life and immerse yourself in nature in this remote and peaceful camp site on the Upper Noosa River.",
+    "booking": null
+  },
+  "160585": {
+    "description": "Escape the crowds at this secluded camping area with great views over Pumicestone Passage, and accessible only by boat.",
+    "booking": null
+  },
+  "160594": {
+    "description": "Bush camping is permitted in Cordalba State Forest. Access is walk-in only and campers need to be fully self-sufficient as no facilities are provided.",
+    "booking": null
+  },
+  "160605": {
+    "description": "Unwind in this large yet peaceful retreat amongst paperbark and eucalypt woodlands on the banks of the Upper Noosa River.",
+    "booking": null
+  },
+  "160624": {
+    "description": "Nestled along Cocoa Creek, set up a camper trailer or tent beside your four-wheel-drive in close proximity to Cocoa Creek.",
+    "booking": null
+  },
+  "160656": {
+    "description": "This bush camping area is located throughout the Baldy Mountain Forest Reserve.",
+    "booking": null
+  },
+  "160660": {
+    "description": "Pitch a tent, drop a fishing line and truly get back to nature in the remote upper reaches of the Noosa River.",
+    "booking": null
+  },
+  "160676": {
+    "description": "Flinders Island camping area is situated in open grassland, with little natural shade, located a short walk from the beach.",
+    "booking": null
+  },
+  "160680": {
+    "description": "Set beside Kobble Creek, this walk-in remote camp site is perfect for self-sufficient adventurers seeking seclusion and unspoiled nature.",
+    "booking": null
+  },
+  "160698": {
+    "description": "Immerse yourself in the cool green of the great outdoors at this remote spot in the far reaches of the Upper Noosa River.",
+    "booking": null
+  },
+  "160704": {
+    "description": "More suited as an overnight stopover, this roadside camping area has views over a gentle bend in the Kennedy River.",
+    "booking": null
+  },
+  "160714": {
+    "description": "Camp in amongst shady ironbarks in an area steeped in pastoral history and relax after an adventurous day’s walk.",
+    "booking": null
+  },
+  "160723": {
+    "description": "Skull camp camping area is an open forest site in the foothills on the south-eastern side of Mount Maroon located on Map Sheet: Maroon 9441-42, Grid Reference: 734 772.",
+    "booking": null
+  },
+  "160742": {
+    "description": "Revel in the seclusion of this bushland camp site, with adjacent landing jetty, on the bank of the Upper Noosa River.",
+    "booking": null
+  },
+  "160763": {
+    "description": "Mango Lagoon 3 camping area is located in the Coen River Section of the park and features camping in open woodland beside Mango Lagoon.",
+    "booking": null
+  },
+  "160770": {
+    "description": "Oystercatcher camping area has shady beach-front vegetation and is bound by tidal creeks.",
+    "booking": null
+  },
+  "160805": {
+    "description": "Refresh after a strenuous day’s walk or ride in this walkers’ camp tucked away in eucalypt woodland, with amazing views nearby.",
+    "booking": null
+  },
+  "160848": {
+    "description": "Griffiths Creek camping area is a flat open grassy area sited about 100m from the creek bank. The Escarpment track walk has a trailhead at this camping area.",
+    "booking": null
+  },
+  "160853": {
+    "description": "Redbank Hut bush camping area is an open cleared area near the old Redbank Hut.",
+    "booking": null
+  },
+  "160872": {
+    "description": "Hoop Pines camping area is a pleasant site on Yamahra Creek in a hoop pine grove located on Map Sheet: Mt Lindesay 9441-13, Grid Reference: 666 751.",
+    "booking": null
+  },
+  "160876": {
+    "description": "Twin Lagoons 2 camping area is located in the Langi Section of the park and features camping in open woodland beside the lagoon.",
+    "booking": null
+  },
+  "160880": {
+    "description": "Wuthara Island bush camping features camping beside the beach overlooking the fringing reef.",
+    "booking": null
+  },
+  "160884": {
+    "description": "Wheeler Island camping area is located near the beach in a remote island setting. This island is popular with day visitors, boat-based campers, recreational and commercial sea kayakers.",
+    "booking": null
+  },
+  "160891": {
+    "description": "After a long day hiking on the K'gari Great Walk, pitch your tent close to what is reputedly the world’s largest perched lake.",
+    "booking": null
+  },
+  "160910": {
+    "description": "Casuarina camping area is nestled in the foredunes with easy access to the beach.",
+    "booking": null
+  },
+  "160934": {
+    "description": "A sandy bush camp on the western side of Stephens Island.",
+    "booking": null
+  },
+  "160967": {
+    "description": "Cockatoo Beach, North Molle Island camping area features a number of large campsites around the forest edge face Daydream, Mid and South Molle islands.",
+    "booking": null
+  },
+  "160971": {
+    "description": "Get back to nature at this bush camp site, with stunning views over Pumicestone Passage to the Glass House Mountains and Toorbul.",
+    "booking": null
+  },
+  "160998": {
+    "description": "T Junction camping area is a pristine, rarely visited rainforest site. Well protected in windy weather.",
+    "booking": null
+  },
+  "161019": {
+    "description": "Humpy Island camping area is sheltered by Casuarina groves, the camping area is one of the most popular in the Keppels. The island boasts scenic views over Keppel Bay and gives easy access to fringing reefs for diving and snorkelling.",
+    "booking": null
+  },
+  "161054": {
+    "description": "Make this camping area your Rinyirru base, high on a bank at the junction of Brown Creek and the Bizant River.",
+    "booking": null
+  },
+  "161100": {
+    "description": "Broadwater Waterhole camping area is surrounded by mulga and gidgee woodlands.",
+    "booking": null
+  },
+  "161124": {
+    "description": "Follow Running Creek from the foothills, up the narrowing valley to this quiet camp site in thick rainforest.",
+    "booking": null
+  },
+  "161134": {
+    "description": "Relax in this peaceful remote camping area near the banks of Gregory River and enjoy brilliant birdwatching and wildlife spotting.",
+    "booking": null
+  },
+  "161156": {
+    "description": "Revel in the isolation of this densely-forested bend in the river in the far upper reaches of the Noosa River.",
+    "booking": null
+  },
+  "161170": {
+    "description": "Seven Mile camping area is adjacent to a large waterhole on the banks of the North Kennedy River, this spot is ideal for fishing.",
+    "booking": null
+  },
+  "161215": {
+    "description": "Castle Rock (trailer sites) camping area has semi-grassed and semi-shaded sites suitable for small caravans and motorhomes, and various-sized camper trailers. Sites are 12m x 9m in size.",
+    "booking": null
+  },
+  "161246": {
+    "description": "Your perfect camp site awaits! Find the one that is just right for you on the eastern coast of Cape Palmerston.",
+    "booking": null
+  },
+  "161253": {
+    "description": "Waddy Point (top) camping area features a formal, fenced camping area set in coastal woodland near a rocky headland.",
+    "booking": null
+  },
+  "161259": {
+    "description": "Unwind and reconnect with nature in this beautiful and remote camp site on the Upper Noosa River.",
+    "booking": null
+  },
+  "161264": {
+    "description": "Soak up the solitude at the most remote camp site retreat on the Upper Noosa River.",
+    "booking": null
+  },
+  "161279": {
+    "description": "Two Islands (a) bush camping features a forested sand cay near the north-western edge of the reef.",
+    "booking": null
+  },
+  "161291": {
+    "description": "Set up camp in a beach environment in close proximity to to Salmon Creek.",
+    "booking": null
+  },
+  "161295": {
+    "description": "Russell Island camping area is the most popular island in the Cairns section of the Great Barrier Reef Marine Park.",
+    "booking": null
+  },
+  "161304": {
+    "description": "The Razorback camping area features a secluded small camping area in a tall blackbutt forest setting.",
+    "booking": null
+  },
+  "161308": {
+    "description": "Vardons Lagoon camping area is located in the Coen River Section of the park and features camping in a cleared area beside Vardons Lagoon.",
+    "booking": null
+  },
+  "161314": {
+    "description": "Rum Jungle camping area is a sheltered site in a tiny pocket of rainforest in the saddle between Mount Barney’s east and west peaks located on Map Sheet: Mt Lindesay 9441-13, Grid Reference: 697 715.",
+    "booking": null
+  },
+  "161329": {
+    "description": "Escape the city bustle and hit the trail on foot to this remote bush camp, set among picturesque eucalypts.",
+    "booking": null
+  },
+  "161335": {
+    "description": "Turtle Street camping area is located under coastal she-oaks with easy access to the beach.",
+    "booking": null
+  },
+  "161343": {
+    "description": "Camp under the stars above the Bizant River and explore the natural riches of the rivers and Princess Charlotte Bay.",
+    "booking": null
+  },
+  "161351": {
+    "description": "Spend the night camping at this picturesque, remote destination set high of a forested ridge above Nundubbermere Falls.",
+    "booking": null
+  },
+  "161374": {
+    "description": "Scattered along a large waterhole on the Normanby River, these camp sites are a fisher’s delight.",
+    "booking": null
+  },
+  "161395": {
+    "description": "Mount Spec remote bush camping is hike-in only.",
+    "booking": null
+  },
+  "161411": {
+    "description": "Mango Lagoon 2 camping area is located in the Coen River Section of the park and features camping in open woodland beside Mango Lagoon.",
+    "booking": null
+  },
+  "161423": {
+    "description": "Enjoy the tranquillity and seclusion of this rustic bush camp, set high on the ridge near Kobble Creek waterfall.",
+    "booking": null
+  },
+  "161496": {
+    "description": "Spend a relaxing night in an open clearing beneath starry skies in this walkers’ camp near the top of Underground Creek.",
+    "booking": null
+  },
+  "161510": {
+    "description": "Barrabool remote camping area has three, small sites in montane heath between rocky outcrops.",
+    "booking": null
+  },
+  "161522": {
+    "description": "Moonlight Dam walkers’ camp within Homevale National Park is located on the edge of Moonlight Dam—a popular place for birds to drink at dusk.",
+    "booking": null
+  },
+  "161538": {
+    "description": "Caiwarro Waterhole bush camping area is located in a shady area beside waterholes along the Paroo River, where you can go swimming, fishing, canoeing, birdwatching and bushwalking.",
+    "booking": null
+  },
+  "161548": {
+    "description": "Enjoy this shady camp site, with canoe landing and river views, on the Upper Noosa River.",
+    "booking": null
+  },
+  "161570": {
+    "description": "Shirley Shearing Shed camping area features a wide-open camping area near the old shearing shed close to Bullock Creek.",
+    "booking": null
+  },
+  "161574": {
+    "description": "Arrive by 4WD or by boat and camp with your friends in this spacious camping area on the shores of Pumicestone Passage.",
+    "booking": null
+  },
+  "161578": {
+    "description": "Spend a night camped amongst banksias and scribbly gums in this large popular camp site on the Upper Noosa River.",
+    "booking": null
+  },
+  "161594": {
+    "description": "Miall Island camping area features fringing reefs on the south-eastern and northern sides of the island are very good for diving and snorkelling. The camping area is behind the small beach and fore dune to the south-west.",
+    "booking": null
+  },
+  "161609": {
+    "description": "Find your piece of paradise at the northern-most camping area in the national park (CYPAL), sitting high on the banks of the beautiful Annie River.",
+    "booking": null
+  },
+  "161618": {
+    "description": "Tancred Island, Shute Harbour camping area is close to mainland facilities, however, this private campsite is hidden from Shute Harbour by Repair Island. The area is suitable for walk-in camping and there are no facilities.",
+    "booking": null
+  },
+  "161630": {
+    "description": "Denham Range walkers’ camp located in Crediton State Forest offers cool breezes and views from the mountain ridge.",
+    "booking": null
+  },
+  "161653": {
+    "description": "Cedar Pass camping area is a pleasant rainforest site. Well protected in windy weather.",
+    "booking": null
+  },
+  "161667": {
+    "description": "Armit Island camping area is suitable for small groups - this pretty campground among casuarina trees provides a wilderness camping experience.",
+    "booking": null
+  },
+  "161674": {
+    "description": "Denman Island camping area features a small island offering pleasant bush camping with a remote feel.",
+    "booking": null
+  },
+  "161690": {
+    "description": "Relax in this laid-back camping area on the banks of Coochin Creek, set amid open forest and woodlands.",
+    "booking": null
+  },
+  "161937": {
+    "description": "You will need to stay for a few days to fully unwind and experience all this magical part of the world has to offer.",
+    "booking": "https://book.parks.qld.gov.au/smalleys-beach"
+  },
+  "161987": {
+    "description": "Lost World—Creek remote bush camp site is an off-track camping area. It is a rough bush camp site located in tall open eucalypt forest near a creek.",
+    "booking": null
+  },
+  "162011": {
+    "description": "Camp in this broad grassy camping area surrounded by eucalypt forest, and spend your days walking, swimming, canoeing and relaxing.",
+    "booking": null
+  },
+  "162036": {
+    "description": "Mount Halifax remote bush camping is hike-in only.",
+    "booking": null
+  },
+  "162060": {
+    "description": "Cleared Ridge camping area is located on top of a ridge along a fire trail located on Map Sheet: Mt Lindesay 9441-13, Grid Reference: 676 745.",
+    "booking": null
+  },
+  "162070": {
+    "description": "Old Hut Site camping area is an exposed site in the saddle between Mount Barney’s east and west peaks located on Map Sheet: Mt Lindesay 9441-31, Grid Reference: 698 716.",
+    "booking": null
+  },
+  "162116": {
+    "description": "Second Coen River camping area is located in the Coen River Section of the park and features camping in a cleared area beside the Coen River.",
+    "booking": null
+  },
+  "162136": {
+    "description": "Goldsborough Valley camping area features a shady camping area adjacent to the Mulgrave River with fire ring and toilet facilities.",
+    "booking": null
+  },
+  "162152": {
+    "description": "Stay the night at a popular rainforest camp site just south of the spectacular rock shelf called Lizard Point.",
+    "booking": null
+  },
+  "162197": {
+    "description": "Camp close to a mangrove and creek environment in your camper trailer or tent beside your four-wheel-drive vehicle.",
+    "booking": null
+  },
+  "162205": {
+    "description": "Camp in solitude near the banks of Torrens Creek under the shade of coolabah trees and river red gums. Spot sugar gliders and brushtail possums in the river-side trees at night.",
+    "booking": null
+  },
+  "162222": {
+    "description": "10 Mile Junction camping area is located in the Langi Section of the park and features camping in a sandy site beside the Archer River.",
+    "booking": null
+  },
+  "162269": {
+    "description": "Unwind and relax in this shady camping area, high on the bank overlooking tidal Five Mile Creek and close to Annie River.",
+    "booking": null
+  },
+  "162281": {
+    "description": "Sit around a fire at a camping area that boasts stunning ocean views, fantastic fishing and the nearby Binngih Sandblow.",
+    "booking": null
+  },
+  "162328": {
+    "description": "Recharge after a hard day’s walk with a peaceful night beside the creek beneath towering sandstone walls of the gorge.",
+    "booking": null
+  },
+  "162357": {
+    "description": "Fit, prepared and experienced walkers can explore grassy open woodlands and cool riparian forests on the way to Alligator Falls bush camping area.",
+    "booking": null
+  },
+  "162370": {
+    "description": "This secluded camping area, close to the northern entrance of the national park (CYPAL), is a beautiful place to spend a few days.",
+    "booking": null
+  },
+  "162395": {
+    "description": "East Side Bay camping area on Gloucester Island is set in vegetation behind the beach adjacent to a seasonal freshwater lagoon, this bay provides a pretty and secluded camping experience.",
+    "booking": null
+  },
+  "162436": {
+    "description": "Spend the night camping under stars close to Cockatoo Creek at this walk-in only bush camping area.",
+    "booking": null
+  },
+  "162461": {
+    "description": "Pelican Island is a rarely visited, rugged island covered in grassland and low vine thickets.",
+    "booking": null
+  },
+  "162465": {
+    "description": "Divided Island camping area lies on the island’s western side where the rocky beach is great for beachcombing. Ospreys and white-bellied sea-eagles use the island as a roosting and feeding site.",
+    "booking": null
+  },
+  "162518": {
+    "description": "Cannabullen Creek camping area features a small level clearing in the rainforest 100m from Cannabullen Creek, identified by a timber totem.",
+    "booking": null
+  },
+  "162541": {
+    "description": "Conical Island’s small size together with its stunning views make it an intimate camping destination. A small sandy beach on the southern side complements the rugged, rocky platforms on the more exposed northern and western sides.",
+    "booking": null
+  },
+  "162549": {
+    "description": "Yamahra Creek camping area is near the junction of Mount Barney Creek and Yamahra Creek located on Map Sheet: Mt Lindesay 9441-13, Grid Reference: 668 737.",
+    "booking": null
+  },
+  "162599": {
+    "description": "First Coen River camping area is located in the Coen River Section of the park and features camping on the bank of the Coen River.",
+    "booking": null
+  },
+  "162654": {
+    "description": "Lost World—Saddle remote bush camp site is an off-track camping area. It is a rough bush camp site located in tall open eucalypt forest.",
+    "booking": null
+  },
+  "162733": {
+    "description": "Jeffries Beach is a quiet retreat for self-sufficient campers. Campsites are set among casuarina trees and face north to Platypus Bay.",
+    "booking": null
+  },
+  "162756": {
+    "description": "Lower Portals camping area are three separate sites located next to Mount Barney Creek.",
+    "booking": "https://book.parks.qld.gov.au/lower-portals-bush-camp"
+  },
+  "162773": {
+    "description": "Walters Waterhole camping area features a large open level clearing at the junction of two sections of track, identified by a timber totem.",
+    "booking": null
+  },
+  "162786": {
+    "description": "Hann Crossing camping area is located on the North Kennedy River, not the Hann River (which joins the North Kennedy River downstream). There are camp sites along both the eastern and western banks of the river offering both boat and bank fishing.",
+    "booking": null
+  },
+  "162807": {
+    "description": "Middle Island has three separate camping areas, each located at one of the island’s three beaches.",
+    "booking": null
+  },
+  "162825": {
+    "description": "Outer Newry Island camping area features a walking track that leads from the rocky beach to this secluded site overlooking the passage between Outer Newry and Newry islands.",
+    "booking": null
+  },
+  "162879": {
+    "description": "Paddys Plain camping area is an open forest site located on Paddys Gully between Mount Maroon and Mount May located on Map Sheet: Maroon 9441-42, Grid Reference: 712 781.",
+    "booking": null
+  },
+  "162938": {
+    "description": "Spend a peaceful night perched on top of Girraween’s magnificent high country after the strenuous climb to Wallangarra Ridge.",
+    "booking": null
+  },
+  "162942": {
+    "description": "Camping on Flock Pigeon Island is located just east of Clairview and can be reached by boat only.",
+    "booking": null
+  },
+  "163281": {
+    "description": "Soak up the solitude at this peaceful camp site on the banks of a deep and permanent waterhole on the Normanby River.",
+    "booking": null
+  },
+  "163319": {
+    "description": "After a hard day’s walk, soak up the seclusion of this peaceful walkers’ camp in the most southern and remote section of the park.",
+    "booking": null
+  },
+  "163332": {
+    "description": "Revel in this ideal escape on the sandy banks of Tin Can Bay, with fishing, boating, birdwatching and yabby pumping.",
+    "booking": null
+  },
+  "163346": {
+    "description": "Ourimperee Waterhole bush camping area is located in a shady area beside waterholes along the Paroo River, where you can go swimming, fishing, canoeing, birdwatching and bushwalking.",
+    "booking": null
+  },
+  "163794": {
+    "description": "Camping on Shields Island is located near Hexham Island, 35 kilometres north-east of Stanage Bay and can be reached by boat only.",
+    "booking": null
+  },
+  "163813": {
+    "description": "Set yourself up on this shady flat overlooking the Normanby River and birdwatch in the nearby swamps and lagoons.",
+    "booking": null
+  },
+  "163825": {
+    "description": "Set up camp under a canopy of delicate freshwater mangrove flowers on either side of beautiful Saltwater Creek.",
+    "booking": null
+  },
+  "163839": {
+    "description": "The Spit (Western Beach) camping area features shady trees overlooking sandy beaches.",
+    "booking": null
+  },
+  "163864": {
+    "description": "Set up camp surrounded by pisonia forest on the largest of the Capricornia cays, in the Southern Great Barrier Reef.",
+    "booking": null
+  },
+  "163875": {
+    "description": "Rest your weary feet at this walkers’ camp amid grasstrees and open eucalypt forest and be serenaded by the calls of Cooloola’s ‘acid’ frogs.",
+    "booking": null
+  },
+  "163879": {
+    "description": "Mount May Saddle camping area is located in the saddle between Mount May’s north peak and south peak located on Map Sheet: Maroon 9441-42, Grid Reference: 675 785.",
+    "booking": null
+  },
+  "163904": {
+    "description": "Sandy Bay, Long Island camping area features a small secluded beach lined with mangroves and backed by rainforest. Walking track depart the campsite allowing you to explore Long Island.",
+    "booking": null
+  },
+  "163928": {
+    "description": "Camp beside this large waterhole on the Laura River and explore the feature-packed southern part of the national park (CYPAL).",
+    "booking": null
+  },
+  "163961": {
+    "description": "Camping on Aquila Island is located 16 kilometres north-east of Clairview and can be reached by boat only.",
+    "booking": null
+  },
+  "163981": {
+    "description": "North Jardine River camping area features sandy sites on the northern bank of the Jardine River, accessed from the north only and is 32km south of Injinoo.",
+    "booking": null
+  },
+  "164016": {
+    "description": "This centrally-located camping area is considered one of the best fishing spots in the national park (CYPAL)... and you can have it all to yourself!",
+    "booking": null
+  },
+  "164060": {
+    "description": "North Palmer River camping area is located beside the North Palmer River in a remote bush setting.",
+    "booking": null
+  },
+  "164100": {
+    "description": "Little Boomerang Waterhole camping area is located on the banks of the Barcoo River. Camp near the shade of river red gums and tea-trees.",
+    "booking": null
+  },
+  "164121": {
+    "description": "Camp in this shady camping area with endless views of the surrounding landscape and refresh after a long day’s hike.",
+    "booking": null
+  },
+  "164139": {
+    "description": "South Jardine River camping area features sandy sites on the southern bank of the Jardine River, on the Old Telegraph Track, 24km south of the Jardine River ferry crossing.",
+    "booking": null
+  },
+  "164148": {
+    "description": "Horsetailer Waterhole camping area is located in the Archer Bend Section of the park and features camping on the bank of the Archer River.",
+    "booking": null
+  },
+  "164154": {
+    "description": "Discover your own Robinson Crusoe-style wilderness experience on this seemingly remote coral cay, in the Southern Great Barrier Reef.",
+    "booking": null
+  },
+  "164182": {
+    "description": "Overlooking the Hinchinbrook Channel, this is the only camping area on the western side of Hinchinbrook Island.",
+    "booking": null
+  },
+  "164189": {
+    "description": "After a long hot day’s walk, settle in for the night amongst cool towering rainforest that, remarkably, grows on sand.",
+    "booking": null
+  },
+  "164240": {
+    "description": "Choose from a variety of shady camp sites overlooking this secluded lagoon on the Normanby River.",
+    "booking": null
+  },
+  "164252": {
+    "description": "Captain Billy Landing camping area is located directly beside the beach, offering opportunities for beach walking and fishing.",
+    "booking": null
+  },
+  "164271": {
+    "description": "If birdwatching is one of your passions, be sure to book in at this peaceful lagoon, fringed by freshwater mangroves.",
+    "booking": null
+  },
+  "164277": {
+    "description": "Camping on Hexham Island is located 35 kilometres north-east of Stanage Bay and can be reached by boat only.",
+    "booking": null
+  },
+  "164291": {
+    "description": "Waddy Point beachfront camping area faces north, under allocasuarina trees, on the beachfront of Waddy Point. The camping area is located on the north-east coast of K'gari, approximately 100km north of the Hook point barge landing area.",
+    "booking": null
+  },
+  "164314": {
+    "description": "This well-appointed and popular camping area is sprawled along an 8km stretch of permanent waterholes on the Normanby River.",
+    "booking": null
+  },
+  "164331": {
+    "description": "Saddleback Island features a small site on the island’s sandy spit – a wilderness camping experience but can be exposed during northerly winds.",
+    "booking": null
+  },
+  "164366": {
+    "description": "With plenty of space and 3 adjoining sites, this centrally-located camping area is perfect for groups travelling together.",
+    "booking": null
+  },
+  "164372": {
+    "description": "Swap modern life for rugged landscapes, spectacular panoramas and pristine forests at this secluded remote bush camp near Northbrook Mountain summit.",
+    "booking": null
+  },
+  "164386": {
+    "description": "South Repulse Island features a sheltered bay and campsite with views of Conway Range.",
+    "booking": null
+  },
+  "164437": {
+    "description": "After a tiring day’s walk, relax near the banks of the Upper Noosa River and a cultural site once known as Log Landing.",
+    "booking": null
+  },
+  "164504": {
+    "description": "Old Archer Crossing camping area is located in the Langi Section of the park and features camping on the bank of the Archer River at the site of the old crossing.",
+    "booking": null
+  },
+  "164580": {
+    "description": "Governors Waterhole camping area is located in the Archer Bend Section of the park and features camping in an open woodland area beside Governors Waterhole.",
+    "booking": null
+  },
+  "165107": {
+    "description": "Camp nestled in pisonia forest with endless reef and ocean views in the southern Great Barrier Reef and let lapping waves lull you to sleep.",
+    "booking": null
+  },
+  "165120": {
+    "description": "Camping on High Peak Island is very remote, 160 kilometres north of Yeppoon, 180 kilometres south-east of Mackay and can be reached by boat only.",
+    "booking": null
+  },
+  "165148": {
+    "description": "Boonah Border Gate to ‘Avocado farm’ camping area consists of various sites along the State Border generally used for walking the Scenic Rim located on mount Clunie, Mount Lindesay and Palen Creek map sheets.",
+    "booking": null
+  },
+  "165166": {
+    "description": "Located near beautiful Noah Beach, pitch a tent beneath the forest canopy at the only national park camping area in Daintree National Park (CYPAL).",
+    "booking": null
+  },
+  "165172": {
+    "description": "North Keppel Island (Considine Beach) camping area features an open, grassy areas scattered with Livistona palms and the native hibiscus or cotton tree.",
+    "booking": null
+  },
+  "165219": {
+    "description": "Surrounded by she-oaks, Tug’s Point offers a pleasant site for day visitors and campers.",
+    "booking": null
+  },
+  "165273": {
+    "description": "Remote bush camping is available to experienced and well-equipped bushwalkers who wish to undertake extended overnight hikes in the Mount Elliot section of the park.",
+    "booking": null
+  },
+  "165291": {
+    "description": "Peach Trees wheelchair friendly camp site with capacity of four is suitable for tent camping beside your car, caravan, camper trailer or campervan.",
+    "booking": null
+  },
+  "165302": {
+    "description": "Penrith Island is one of the most remote in the South Cumberland Islands National Park.",
+    "booking": null
+  },
+  "165316": {
+    "description": "Settle in for the night at this sheltered layover spot surrounded by forest dominated by New England blackbutt.",
+    "booking": null
+  },
+  "165334": {
+    "description": "South Johnstone camping area features partially shady camp sites near the bank of the South Johnstone River.",
+    "booking": null
+  },
+  "165357": {
+    "description": "Montserrat Lookout camping area is a popular open forest site on summit with good views of Mount Barney from a different perspective.",
+    "booking": null
+  },
+  "165367": {
+    "description": "Prized as one of the top fishing spots in the national park (CYPAL), take your pick from 4 secluded camp sites along this large and permanent waterhole.",
+    "booking": null
+  },
+  "165379": {
+    "description": "Close to the Laura River, this camping area in the southern part of the national park (CYPAL) is a great place to overnight after a dusty day on the road.",
+    "booking": null
+  },
+  "165507": {
+    "description": "Nitchaga Creek and Wall Creek roads provide areas to camp which are not defined.",
+    "booking": null
+  },
+  "165527": {
+    "description": "Take your pick from this group of camp sites scattered along the beautiful Normanby River in the central area of the national park (CYPAL).",
+    "booking": null
+  },
+  "165623": {
+    "description": "Soak up the remoteness of this walkers’ camp and enjoy superb views over Lake Cootharaba and glimpses of the ocean.",
+    "booking": null
+  },
+  "165839": {
+    "description": "Koolmoon Creek camping area features a small clearing in the rainforest near Koolmoon Creek, identified by a timber totem.",
+    "booking": null
+  },
+  "165883": {
+    "description": "Mt Ballow—Junction Peak camping area is a small camp site amongst Antarctic beech trees.",
+    "booking": null
+  },
+  "165892": {
+    "description": "Camp on the bank above Lawn Hill Creek, nestled in a gorge carved into the surrounding dry savannah landscape.",
+    "booking": null
+  },
+  "165912": {
+    "description": "Soak up the peace and quiet in a beautiful camping area with ‘million-star rating’ and endless views, beside the Maranoa River.",
+    "booking": null
+  },
+  "165927": {
+    "description": "Upper Davies Creek camping area consists of 8 separate and numbered camp sites scattered along a stretch of Davies Creek in tall open forest.",
+    "booking": null
+  },
+  "165935": {
+    "description": "Mulgrave River (Goldfield trail) camping area is located beside the Mulgrave River top causeway, half way along the Goldfield trail.",
+    "booking": null
+  },
+  "166003": {
+    "description": "Koombooloomba National Park bush camping area is located adjacent to Koombooloomba Dam.",
+    "booking": null
+  },
+  "166008": {
+    "description": "After a challenging day clambering over ridge tops on Girraween’s ‘wild side’, camp in a eucalypt woodland rich in natural wonders.",
+    "booking": null
+  },
+  "166026": {
+    "description": "Get away from it all and spend a night under the stars in this peaceful riverside camping area.",
+    "booking": null
+  },
+  "166033": {
+    "description": "Enjoy secluded camping in coastal forest, with breathtaking views over Hayman Island.",
+    "booking": null
+  },
+  "166037": {
+    "description": "Relax at this shady and peaceful camping area, sprawled along a deep waterhole on the Normanby River.",
+    "booking": null
+  },
+  "166069": {
+    "description": "Scouts camp is nestled on the foreshore at the southern side of Waterpark Headland in Corio Bay.",
+    "booking": null
+  },
+  "166129": {
+    "description": "Barney Gorge Junction camping area is a large site located at the junction of Barney Gorge and Mount Barney Creek.",
+    "booking": null
+  },
+  "166151": {
+    "description": "Ballow Creek Junction camping area is a rainforest camp site at junction of Mount Ballow and Mount Barney Creeks.",
+    "booking": null
+  },
+  "166155": {
+    "description": "The 32km Thorsborne Trail, along Hinchinbrook Island's east coast. The trail is a remote and challenging walking experience, and in some areas, is rough and difficult to traverse.",
+    "booking": null
+  },
+  "166167": {
+    "description": "Flaxton walkers' camp is set within tall eucalypt forest with a fern understorey. Here you can enjoy being woken by early morning bird songs.",
+    "booking": null
+  },
+  "166171": {
+    "description": "Poverty Creek camping area is a large area that has open grassy sites and shady trees. It is situated on land that was once a cattle property.",
+    "booking": null
+  },
+  "166175": {
+    "description": "Mouth of Kolan River camping area features bush camping behind the foredunes, just a short walk to the water and beach. Small boats can be moored next to individual campsites.",
+    "booking": null
+  },
+  "166189": {
+    "description": "Mouth of Baffle Creek camping area features bush camping under the coastal she-oaks, overlooking the estuary and Sandy Beach.",
+    "booking": null
+  },
+  "166207": {
+    "description": "Cockermouth Island is a hilly island is mainly open grassland. Large tidal lagoons occur on the island’s western side where low tides expose an ancient Pleistocene reef.",
+    "booking": null
+  },
+  "166224": {
+    "description": "Lower Davies Creek camping area is nestled among granite boulders in open woodland beside the crystal clear waters of Davies Creek.",
+    "booking": null
+  },
+  "166229": {
+    "description": "Ubajee walkers' camp is set within blackbutt Eucalyptus pilularis forest and situated at the eastern edge of the scenic Gheerulla Creek valley.",
+    "booking": null
+  },
+  "166262": {
+    "description": "Stay for a few relaxing days at this quiet and shady oasis on a shallow section of the mighty Normanby River.",
+    "booking": null
+  },
+  "166297": {
+    "description": "Tucked away from passing boat traffic, this secluded site forms the gateway to the Whitsundays’ rich and vibrant cultural history.",
+    "booking": null
+  },
+  "166301": {
+    "description": "Remote bush camping is available to experienced and well-equipped bushwalkers who wish to undertake extended overnight hikes in the Mount Cleveland section of the park.",
+    "booking": null
+  },
+  "166558": {
+    "description": "Set up camp in this picturesque coral cove and wake to uninterrupted views stretching out over the Coral Sea.",
+    "booking": null
+  },
+  "166571": {
+    "description": "Sandy Bay, South Molle Island camping area features a good open camping area with a long sandy beach, providing an excellent opportunity for beachcombing.",
+    "booking": null
+  },
+  "166615": {
+    "description": "Goldsborough Valley camping area features a shady camping area adjacent to the Mulgrave River with fire ring and toilet facilities.",
+    "booking": null
+  },
+  "166705": {
+    "description": "Escape to a picturesque camping hideaway at the doorstep to the best snorkelling, diving and boating experiences in the Whitsundays.",
+    "booking": null
+  },
+  "166710": {
+    "description": "Wild Cattle Island bush camping is located in a quiet vine forest near Wild Cattle beach and fishing opportunities.",
+    "booking": null
+  },
+  "166781": {
+    "description": "Camp on the bank above Lawn Hill Creek, nestled in a gorge carved into the surrounding dry savannah landscape.",
+    "booking": null
+  },
+  "166802": {
+    "description": "Escape and unwind at this remote camping area sitting high on a ridge near the mighty Normanby River.",
+    "booking": null
+  },
+  "166819": {
+    "description": "Carter Creek camping area features a small clearing in the rainforest beside Carter Creek, identified by a timber totem.",
+    "booking": null
+  },
+  "167109": {
+    "description": "Set up camp among the casuarinas, with scenic island views and a beautiful sandy beach just a few steps away.",
+    "booking": null
+  },
+  "167166": {
+    "description": "Yamanie camp site is set in open woodland close to the Herbert River and is the pick up point for hikers on the Wet Tropics Great Walk.",
+    "booking": null
+  },
+  "167175": {
+    "description": "End your day at a camp with a spectacular backdrop of views to Mount Moffatt and the southern parts of the park.",
+    "booking": null
+  },
+  "167214": {
+    "description": "Soak up the solitude and seclusion in this peaceful camping area beside Bunbuncundoo Springs, flanked by coloured sandstone cliffs.",
+    "booking": null
+  },
+  "167219": {
+    "description": "Escape the crowds and discover the Whitsundays' best camping area for snorkelling and bushwalking adventures.",
+    "booking": null
+  },
+  "167267": {
+    "description": "Set up camp in your own secluded piece of paradise and discover the walking tracks and snorkelling reefs of Chance Bay.",
+    "booking": null
+  },
+  "167280": {
+    "description": "With sheltered picnic areas, expansive grounds and walking tracks, this camping area is the perfect destination for large groups.",
+    "booking": null
+  },
+  "167291": {
+    "description": "Admire stunning views of Cid Island from this secluded beach camping area.",
+    "booking": null
+  },
+  "167307": {
+    "description": "Thilba Thalba walkers' camp is set in open eucalypt forest and sited to catch the morning sun.",
+    "booking": null
+  },
+  "167315": {
+    "description": "Camp above the broad sandy bank of the Nogoa River, set in a rugged landscape of sandstone outcrops and open woodland.",
+    "booking": null
+  },
+  "167319": {
+    "description": "Nestled against a steep hill, this private camping area is set under a rainforest canopy with spectacular views to Cid Island.",
+    "booking": null
+  },
+  "167330": {
+    "description": "Koombooloomba Conservation Park camping area features a flat camping area with separate sites adjacent to the old Koombooloomba township’s cricket oval.",
+    "booking": null
+  },
+  "167553": {
+    "description": "Camp in a peaceful, open woodland setting at Canns Camp Creek camping area in White Mountains National Park.",
+    "booking": null
+  },
+  "167577": {
+    "description": "Turtle Beach, St Bees has a small sandy beach and bush camping is allowed on the shoreline above the high tide area.",
+    "booking": null
+  },
+  "167583": {
+    "description": "Part of the Wet Tropics Great Walk, Pack Trail walkers’ camp site is a ‘hike-in’ site set in open woodland with views over the Herbert River Valley.",
+    "booking": null
+  },
+  "167588": {
+    "description": "Camp under starry night skies in this spacious camping area on the bank of the serene Marlong Creek.",
+    "booking": null
+  },
+  "167592": {
+    "description": "Herbert River Gorge bush camping is available in a range of landscapes along the Herbert River.",
+    "booking": null
+  },
+  "167665": {
+    "description": "Refuge Bay, Scawfell Island features granite cliffs line the coast of Scawfell Island, the largest national park island in the South Cumberland group.",
+    "booking": null
+  },
+  "167669": {
+    "description": "Burrajum Peak—Barney Spur Knoll camping area is several open eucalypt and rainforest sites generally used for through walking.",
+    "booking": null
+  },
+  "167787": {
+    "description": "Stay a little longer to explore the pure-white silica white sands and turquoise waters of iconic Whitehaven Beach at your own pace.",
+    "booking": "https://book.parks.qld.gov.au/whitehaven-beach-whitsunday-island"
+  },
+  "167807": {
+    "description": "Part of the Wet Tropics Great Walk, Stony Creek walkers’ camp site is a ‘hike-in’ site set in open woodland beside Stony Creek.",
+    "booking": null
+  },
+  "167814": {
+    "description": "Woonoongoora walkers' camp offers commanding views to the west featuring the cliffs of the Lamington Plateau.",
+    "booking": null
+  },
+  "168010": {
+    "description": "Blanket Creek bush camp features shady, she-oak covered bush camp site alongside the Herbert River.",
+    "booking": null
+  },
+  "202242": {
+    "description": "Camp in an open grassy area in the woodlands near Moonstone Hill Resources Reserve.",
+    "booking": null
+  },
+  "203873": {
+    "description": "Queensland Parks and Wildlife Service does not manage the camping area on Dunk Island. See further information on the Dunk Island camping website.",
+    "booking": null
+  },
+  "204217": {
+    "description": "North Point camping area offers large, grassy, defined sites, many with shade. Campground is close to surf beach and within walking distance to Honeymoon Bay.",
+    "booking": null
+  },
+  "204221": {
+    "description": "North Point campground offers large, grassy, defined sites, many with shade. All sites are marked with totems. Campground is close to surf beach and within walking distance to Honeymoon Bay.",
+    "booking": null
+  },
+  "204233": {
+    "description": "Blue Lagoon campground offers beach style camping with medium to large sites, many with shade. All sites are marked with totems. Campground is within easy access to ocean surf beach and within walking distance to Blue Lagoon.",
+    "booking": null
+  },
+  "204241": {
+    "description": "Ben-Ewa campground is in a valley providing shady sites and protection from strong winds. Sites are medium-sized and well-defined. Sheltered bay waters make this campground popular for young families and school groups.",
+    "booking": null
+  },
+  "204249": {
+    "description": "Comboyuro Point is a large campground providing shady sites of various sizes. All sites are marked with totems. The area offers sheltered bay waters.",
+    "booking": null
+  },
+  "204253": {
+    "description": "The Wrecks campground is set next to a sheltered bay. Sites are well defined and surrounded by native trees and shrubs.",
+    "booking": null
+  },
+  "204257": {
+    "description": "Yellow Patch camping zone covers all western beach camp sites in the Yellow Patch area, between North Point and Heath Island. There are no camp sites at Heath Island. Sites vary in size and range from secluded sites to close, social camping areas.",
+    "booking": null
+  },
+  "204261": {
+    "description": "South-west camping zone covers all western camp sites from Tangalooma Bypass to Toulkerrie. Sites vary in size and range from secluded sites to close, social camping areas. Many sites have sea views and shade.",
+    "booking": null
+  },
+  "204265": {
+    "description": "South-east camping zone covers all eastern beach camp sites between Middle Road, heading south to Rous Battery. Sites vary in size and range from secluded sites to close social camping areas. Many sites have ocean views and shade.",
+    "booking": null
+  },
+  "204269": {
+    "description": "North-west camping zone covers beach camp sites between Ben-Ewa and Comboyuro Point campgrounds. Sites vary in size and range from secluded sites to close, social camping areas. Many sites have sea views and shade.",
+    "booking": null
+  },
+  "204273": {
+    "description": "North-east camping zone covers all eastern beach camp sites between Middle Road, heading north to Spitfire Creek, excluding sites in the campground. Sites vary in size and range from secluded sites to close, social camping areas.",
+    "booking": null
+  },
+  "204278": {
+    "description": "This sheltered camping area is beachside accommodation at its greatest! Set yourself up here and explore the surrounding area.",
+    "booking": null
+  },
+  "204284": {
+    "description": "Explore the marine park and recreation area from this intimate seaside base with its endless ocean views.",
+    "booking": null
+  },
+  "204299": {
+    "description": "This is Inskip’s largest camping area and it won’t take you long to work out why it is also the most popular!",
+    "booking": null
+  },
+  "204367": {
+    "description": "There’s something for every camper at this popular beachside spot on the eastern side of the peninsula.",
+    "booking": null
+  },
+  "205265": {
+    "description": "Information about the walkers camps available for booking as part of the Scenic Rim Trail.",
+    "booking": null
+  },
+  "209291": {
+    "description": "Coastal camp sites sheltered behind the dunes close to beaches, scenic drives, walks, lakes and amenities.",
+    "booking": null
+  },
+  "209303": {
+    "description": "Coastal camp sites sheltered behind the dunes close to beaches, scenic drives, walks, lakes and amenities.",
+    "booking": null
+  },
+  "209314": {
+    "description": "Coastal camp sites sheltered behind the dunes close to beaches, scenic drives, walks, lakes and amenities.",
+    "booking": null
+  },
+  "209324": {
+    "description": "Coastal camp sites sheltered behind the dunes close to beaches, scenic drives, walks, lakes and amenities.",
+    "booking": null
+  },
+  "209415": {
+    "description": "There’s something for every camper at this waterfront spot on the western side of the peninsula.",
+    "booking": null
+  },
+  "210510": {
+    "description": "This sheltered camping area is beachside accommodation at its greatest! Set yourself up here and explore the surrounding area.",
+    "booking": null
+  },
+  "211260": {
+    "description": "There’s something for every camper at this popular beachside spot on the eastern side of the peninsula.",
+    "booking": null
+  },
+  "217218": {
+    "description": "Powell Creek camping area is situated overlooking Powell Creek, on a stony plateau amongst the low wattles and mulga trees. Enjoy the peace and tranquillity; the area is ideal for bird watching, photography and bush walking.",
+    "booking": null
+  },
+  "222532": {
+    "description": "Find a site that ticks all your camping boxes at this coastal camping zone, with easy access to Double Island Point and Freshwater.",
+    "booking": null
+  },
+  "222578": {
+    "description": "Opportunity abounds at this sandy, beach-side camping area, a short drive from Double Island Point and Freshwater. Watch the sunrise over the ocean from your tent and revel in the freedom of many happy hours exploring this remote beach.",
+    "booking": null
+  },
+  "222586": {
+    "description": "Unwind and connect with nature at this centrally-located camping zone. Watch the sunrise over the ocean from your tent and revel in the freedom of many happy hours exploring this remote beach.",
+    "booking": null
+  },
+  "222594": {
+    "description": "Base yourself at this beautiful beach-side camping area and spend a few days exploring the surrounding beaches, lakes, walks and drives. Beach camping offers camping behind the foredunes and close to the beach.",
+    "booking": null
+  },
+  "222602": {
+    "description": "Escape the crowds at this quiet camping area, and revel in the freedom of many happy hours exploring this remote beach. If you are looking for a quieter camping experience, Zone 5 offers secluded camping away from the crowds.",
+    "booking": null
+  },
+  "222610": {
+    "description": "Watch the sunrise over the ocean from your tent and revel in the freedom of many happy hours exploring this remote beach. If you are looking for a quieter camping experience, Zone 6 offers secluded camping away from the crowds, with limited capacity.",
+    "booking": null
+  },
+  "222618": {
+    "description": "Unwind and connect with nature as you watch the sunrise over the ocean from your tent and revel in the freedom of many happy hours exploring this remote beach.",
+    "booking": null
+  },
+  "230118": {
+    "description": "Victor Bay, Keswick Island has a sandy beach. Bush camping is allowed on the shoreline above the high tide area.",
+    "booking": null
+  },
+  "230135": {
+    "description": "Singapore Bay, Keswick Island has a long sandy beach and is fringed with coastal she-oaks. Bush camping is allowed on the shoreline above the high tide area.",
+    "booking": null
+  },
+  "230587": {
+    "description": "Hummocky Island has one camping area, located on the north eastern side of the island’s beach and day use area.",
+    "booking": null
+  },
+  "272051": {
+    "description": "From your shady camp site in amongst the granite boulders, enjoy superb views of The Pyramid while surrounded by a spectacular range of birdlife. Tent sites are 5m x 5m in size and are suitable for small to large tents.",
+    "booking": null
+  },
+  "272068": {
+    "description": "From your shady camp site in amongst the granite boulders, enjoy superb views of The Pyramid while surrounded by a spectacular range of birdlife. Sites are 12m x 9m, and are suitable for camper trailers and caravans.",
+    "booking": null
+  },
+  "272080": {
+    "description": "Two semi-grassed and semi-shaded sites are dedicated for use by people with disabilities (PWD) displaying a government issued disability parking permit.",
+    "booking": null
+  },
+  "272084": {
+    "description": "Very open space with magnificent views to The Pyramid and Castle Rock. This area has 12m x 9m sites, suitable for large camper trailers, caravans and motor homes.",
+    "booking": null
+  },
+  "272104": {
+    "description": "A large grassed open space with magnificent views to The Pyramid and Castle Rock. Suitable for large organised educational groups. (Min. group size 25, max. group size 55).",
+    "booking": null
+  },
+  "286577": {
+    "description": "Escape the crowds at this secluded camping area in Naree Budjong Djara National Park. With great views over the bay islands and Moreton Bay Marine Park, and only accessible by watercraft.",
+    "booking": null
+  },
+  "385484": {
+    "description": "Stop at this camping zone on your way to other features, or make it your base for exploring the Lincoln bomber wreck and Mount Superbus–the highest point in the national park.",
+    "booking": null
+  },
+  "385498": {
+    "description": "You'll love the physical challenge of navigating your way to this remote camping zone.",
+    "booking": null
+  },
+  "385506": {
+    "description": "Options are abundant in this camping zone. Spend a quiet night on a saddle deep in the park, appreciate elevated montane heath sites or experience sprawling views of volcanic peaks from the floor of the Fassifern Valley.",
+    "booking": null
+  },
+  "385514": {
+    "description": "Surrounded by dense subtropical rainforest, this camping zone is popular as a layover on longer walks in the park. This camping zone does not include Scenic Rim Trail walkers’ camps, these should be booked separately.",
+    "booking": null
+  },
+  "398119": {
+    "description": "Spend a night camping in the cool refuge of Alligator Creek camping area with easy access to walking tracks and the spacious day-use area.",
+    "booking": null
+  },
+  "405300": {
+    "description": "Located along the Little River, Mima Teti camping area has 5 separate, partially shaded camp sites available to the public and 1 commercial tour operator site.",
+    "booking": null
+  },
+  "441580": {
+    "description": "These tent only camp sites are part of Baŋgurru camping area, Wallaman Falls, Girringun National Park. Set in open woodland near Stony Creek, this large open camping area can accommodate 3 small groups and is suitable for tent camping only.",
+    "booking": null
+  }
+}

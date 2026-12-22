@@ -1,6 +1,28 @@
 # CampScout
 
-Queensland camping data for a map and trip planner. Phase 1 includes the campground directory, historical demand statistics and a reproducible Python importer. The checked-in [public data](public/data/) is ready to use without downloading the raw reports.
+[Open CampScout](https://campscout-queensland.racingelm2048.chatgpt.site) to find Queensland campgrounds and compare historical booking patterns. The React app reads the aggregated public files directly. No server, account, permit downloads or API keys are required to run the web app.
+
+## Web app
+
+From the repository root with Node.js 24 and npm, run the following commands.
+
+```sh
+npm ci
+npm test
+npm run dev
+```
+
+`npm run build` type-checks the TypeScript source and creates the production site in `dist/`. Use `npm run preview` to inspect the build locally. Serve the entire directory over HTTP, including the `.geojson` files. Vite uses relative asset paths and client-side hash routes, so static hosts can serve profile and map links without rewrite rules. The [web workflow](.github/workflows/web.yml) tests and builds on pushes to main and pull requests. Hosting is a separate release step. A GitHub push does not update the hosted copy.
+
+- Search matches all words across the campground name, park and region. Selected tags are combined with AND. Missing access or facility tags stay unknown.
+- Choosing a month changes historical figures on cards and preselects that month on profiles. “Lowest average” ranks by people booked per night, using the selected calendar month or an equally weighted mean of the 12 calendar months. Sparse histories and zero-coverage months sort last. “Most booked” uses total person-nights for the full period. Featured results show one campground from each matching park before repeats.
+- Discovery and map filters travel in the URL. Saved IDs use browser-local storage. Private browsing or clearing site data may remove them. Map tiles load from OpenStreetMap and a [local overview](public/map/README.txt) provides geographic context when tiles fail.
+- Direct reservations are handled by official services. Eight featured links are verified from Queensland Parks pages in this snapshot. All other entries use the corresponding official campground page. A permit area can cover multiple camps.
+- [Photo credits](src/credits.json) include authors, source pages and licences. Images are resized, converted to WebP and cropped for display, with each version retained under the linked licence. Photos show park or regional scenery. Labelled artwork fills remaining gaps. The hero is an original AI-generated illustration. [Browser software and fonts](public/licences.txt) and [map credits](public/map/README.txt) have separate licences.
+
+## Data foundations
+
+The directory, historical statistics and Python importer can be used independently of the web app.
 
 ## Snapshot
 
@@ -18,7 +40,7 @@ The 22 December 2026 build covers **1 January 2023 to 30 September 2026**. It re
 
 A person-night means one person on a permit for one night, including infants. The figures describe bookings. They cannot establish attendance, capacity, vacancies, current closures or safety. Some points represent whole zones or walking routes. Use the linked official pages for current travel information.
 
-## Run
+## Refresh the data
 
 Use Python 3.11 or newer from the repository root. The pipeline uses the standard library only. The initial download is about 180 MiB. The tests run offline using synthetic reports and the committed snapshot.
 
@@ -28,9 +50,15 @@ python -m campscout
 python -m campscout --offline
 ```
 
-The default build queries the CKAN catalogue and current directory and spatial feeds, verifies cached CSVs against Queensland's archive information, then fetches missing or revised reports. The offline build reuses the complete local cache. For an isolated run, use `python -m campscout --cache .cache/fresh --output .cache/preview`. Keep raw files in the ignored cache. Commit only the four aggregate files when updating the snapshot.
+The default build queries the CKAN catalogue and current directory and spatial feeds, verifies cached CSVs against Queensland's archive information, then fetches missing or revised reports. The offline build reuses the complete local cache. For an isolated run, use `python -m campscout --cache .cache/fresh --output .cache/preview`. Keep raw files in the ignored cache. The core pipeline produces four aggregate files. Regenerate the optional web summaries from the same directory cache before publishing updated data.
 
-The [data workflow](.github/workflows/data.yml) tests pushes to main and pull requests. Monthly and manual runs also rebuild and upload the four files as a reviewable artifact. The workflow has read-only repository access. Review the metadata and unmatched labels before replacing the published files. If an official ID disappears, check its replacement in the Parks directory and review the corresponding rows in [aliases.csv](seeds/aliases.csv) and [shared.csv](seeds/shared.csv).
+```sh
+python scripts/park_details.py --fetch 158517 167787 162756 161937 154407 160566 155726 157549
+```
+
+The script uses the QPWS directory text and checks requested pages for a matching canonical URL and a unique official booking link. It caches responses in `.cache/park-pages/` and spaces new page requests at least 20 seconds apart. Without `--fetch` only cached pages are used. A missing or ambiguous link falls back to the listing’s official page. Review and commit only the five public data files. Run both test suites and rebuild the web app before redeploying.
+
+The [data workflow](.github/workflows/data.yml) tests pushes to main and pull requests. Monthly and manual runs also rebuild and upload the five files as a reviewable artifact. The workflow has read-only repository access. Review the metadata and unmatched labels before replacing the published files. If an official ID disappears, check its replacement in the Parks directory and review the corresponding rows in [aliases.csv](seeds/aliases.csv) and [shared.csv](seeds/shared.csv).
 
 ## Use the data
 
@@ -38,6 +66,7 @@ The [data workflow](.github/workflows/data.yml) tests pushes to main and pull re
 | --- | --- |
 | [campgrounds.geojson](public/data/campgrounds.geojson) | WGS84 points in longitude, latitude order, identifiers, access, facilities, regions, official links and coordinate checks |
 | [demand-stats.json](public/data/demand-stats.json) | Calendar months and historical series keyed by demand ID |
+| [park-details.json](public/data/park-details.json) | QPWS summaries and verified direct booking links keyed by campground ID |
 | [metadata.json](public/data/metadata.json) | Reporting windows, input sources and checksums, output digests, import diagnostics and counts |
 | [unmatched.json](public/data/unmatched.json) | Historical names and aggregate counts requiring review, without guessed coordinates |
 
@@ -74,6 +103,8 @@ For example, Charlie Moreland camping area has 105,167 booked person-nights in t
 5. Check all sums before exporting. A release with under 90% usable rows or a build with under 95% of person-nights mapped stops for review. No customer postcodes, reservation identifiers or individual dates are exported.
 
 ## Sources and attribution
+
+Descriptions © [State of Queensland (Department of the Environment, Tourism, Science and Innovation)](https://www.detsi.qld.gov.au/help/legal/copyright) 2017–2026, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Some descriptions shortened.
 
 © State of Queensland. Adapted and aggregated by CampScout under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Retain attribution when reusing the data.
 
