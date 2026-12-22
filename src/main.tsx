@@ -7,6 +7,9 @@ import {initial,loadData,select,regions,groups,months,type Criteria,type Sort} f
 import {Profile,Sources} from './detail'
 import './style.css'
 import Planner from './Planner'
+import {Trips} from './Trips'
+import {ItineraryEditor,type Draft} from './ItineraryEditor'
+import {useItineraries} from './useItineraries'
 import {defaultTrip,readTrip,parseTrip,writeTrip,type Trip} from './trip'
 import {today} from './planning'
 
@@ -33,7 +36,8 @@ function route(){
   const [path,params]=location.hash.slice(1).split('?')
   const query=new URLSearchParams(params)
   const camp=path.match(/^\/camp\/(\d+)$/)?.[1]??''
-  const page=(camp?query.get('from'):path.slice(1))
+  const itinerary=path==='/trips'?'all':path.match(/^\/trips\/([a-z0-9-]+)$/)?.[1]??(camp?query.get('book')??'':'')
+  const page=itinerary?'saved':(camp?query.get('from'):path.slice(1))
   const region=query.get('region')??''
   const month=Number(query.get('month'))-1
   const sort=query.get('sort') as Sort
@@ -45,9 +49,9 @@ function route(){
   }
   const validPage:Page=page==='map'||page==='saved'||page==='plan'?page:'discover'
   const trip=validPage==='plan'?parseTrip(query,storedTrip()):storedTrip()
-  return {page:validPage,camp,criteria,trip,focus:query.get('pin')??''}
+  return {page:validPage,book:itinerary,camp,criteria,trip,focus:query.get('pin')??''}
 }
-function href({page,camp,criteria:c,trip,focus}:ReturnType<typeof route>) {
+function href({page,book,camp,criteria:c,trip,focus}:ReturnType<typeof route>) {
   const p=new URLSearchParams()
   if(camp && page!=='discover')p.set('from',page)
   if(c.region)p.set('region',c.region)
@@ -57,7 +61,9 @@ function href({page,camp,criteria:c,trip,focus}:ReturnType<typeof route>) {
   if(c.sort!=='Featured')p.set('sort',c.sort)
   if(focus)p.set('pin',focus)
   if(page==='plan')writeTrip(p,trip)
-  return '#/'+(camp?'camp/'+camp:page)+(p.size?'?'+p:'')
+  if(camp&&book)p.set('book',book)
+  const destination=book?(book==='all'?'trips':'trips/'+book):page
+  return '#/'+(camp?'camp/'+camp:destination)+(p.size?'?'+p:'')
 }
 function Brand(){
   return <a className="brand" href="#/discover" onClick={()=>window.scrollTo(0,0)}><img alt="" src="./mark.svg"/>CampScout</a>
@@ -66,6 +72,9 @@ function App(){
   const [view,setView]=useState(route)
   const {criteria,page,camp,focus,trip}=view
   const planning=page==='plan'
+  const library=useItineraries()
+  const [draft,setDraft]=useState<Draft|null>(null)
+  const book=view.book
   const [data,setData]=useState<Awaited<ReturnType<typeof loadData>>>()
   const [failed,setFailed]=useState(false)
   const [saved,setSaved]=useState(readSaved)
@@ -83,6 +92,7 @@ function App(){
   useEffect(()=>{
     loadData().then(setData).catch(()=>setFailed(true))
     const onHistory=()=>{
+      setDraft(null)
       const next=route()
       setView(previous=>JSON.stringify(previous.criteria)===JSON.stringify(next.criteria)
         ? {...next,criteria:previous.criteria} : next)
@@ -91,8 +101,8 @@ function App(){
     return ()=>window.removeEventListener('popstate',onHistory)
   },[])
   useEffect(()=>{
-    document.title=(current?.name??(home?'Discover Queensland campgrounds':map?'Explore map':planning?'Trip planner':'Saved campgrounds'))+' | CampScout'
-  },[current,page])
+    document.title=(current?.name??(book?'Saved trips':home?'Discover Queensland campgrounds':map?'Explore map':planning?'Trip planner':'Saved campgrounds'))+' | CampScout'
+  },[current,page,book])
   function go(v:ReturnType<typeof route>,replace=false) {
     if(replace)history.replaceState(history.state,'',href(v))
     else history.pushState({profile:!!v.camp},'',href(v))
@@ -128,7 +138,13 @@ function App(){
       filters={...filters,month:-1,sort:'Featured',q:add?'':filters.q}
     }
     if(pin)filters=initial
-    go({criteria:filters,page:next,camp:'',focus:pin,trip:revised},!!camp)
+    const showTrips=next==='saved'&&library.entries.length>0
+    go({criteria:filters,page:next,book:showTrips?'all':'',camp:'',focus:pin,trip:revised},!!camp)
+    setLimit(12)
+    window.scrollTo(0,0)
+  }
+  function visit(book:string,replace=false){
+    go({...view,camp:'',page:'saved',book,criteria:initial,focus:''},replace)
     setLimit(12)
     window.scrollTo(0,0)
   }
@@ -167,11 +183,18 @@ function App(){
       <nav aria-label="Main navigation">{nav.map(([id,name,Icon])=>
         <a key={id} href={'#/'+id} aria-current={page===id?'page':undefined} onClick={e=>{
           if(!e.ctrlKey&&!e.metaKey){e.preventDefault();navigate(id)}
-        }}><Icon size={19}/>{name}{id==='saved'&&saved.length>0&&<small>{saved.length}</small>}</a>)}</nav>
-      <div className="region"><Region {...{criteria,change}}/></div>
+        }}><Icon size={19}/>{name}{id==='saved'&&saved.length+library.entries.length>0&&<small>{saved.length+library.entries.length}</small>}</a>)}</nav>
+      <div className="region">{book?<span className="state-label"><MapPin size={18}/>Queensland</span>:<Region {...{criteria,change}}/>}</div>
     </div></header>
     <main>
-      {planning?<Planner camps={data?.camps??[]} {...{criteria,change,trip,saved,toggle,open,warn,failed}} update={updateTrip} span={data?.span??''}/>:<>
+      {savedOnly&&<div className="saved-switch"><div className="wrap">
+        <button aria-pressed={!book} onClick={()=>visit('')}>Campgrounds <span>{saved.length}</span></button>
+        <button aria-pressed={!!book} onClick={()=>visit('all')}>Trips <span>{library.entries.length}</span></button>
+        {!book&&data&&<button className="under" onClick={()=>setDraft({})}>New trip</button>}
+      </div></div>}
+      {book&&failed&&<div role="alert" className="wrap notice">The park directory couldn’t load. Your saved trips are still here. <button className="under" onClick={()=>location.reload()}>Reload</button></div>}
+      {book&&!data&&!failed?<div className="empty" role="status">Loading trips…</div>:book?<Trips {...library} id={book} camps={data?.camps??[]} visit={visit} open={open} edit={existing=>setDraft({existing})}/>:
+      planning?<Planner onSave={()=>setDraft({trip})} camps={data?.camps??[]} {...{criteria,change,trip,saved,toggle,open,warn,failed}} update={updateTrip} span={data?.span??''}/>:<>
       {home?<div className="hero"><div className="wrap">
         <h1>Find your next escape<span>.</span></h1>
         <p>Discover Queensland campgrounds and the best times to visit.</p>
@@ -205,6 +228,11 @@ function App(){
       planLabel={trip.ids.includes(current.id)?'View in trip':trip.ids.length===3?'Manage trip':'Add to trip'}
       onPlan={()=>planning && trip.ids.includes(current.id)?close():navigate('plan','',current.id)}/>}
     {camp&&data&&!current&&<div className="invalid" role="alert">Campground no longer listed. <button className="under" onClick={close}>Dismiss</button></div>}
+    {draft&&<ItineraryEditor draft={draft} saved={saved} camps={data?.camps??[]} close={()=>setDraft(null)} commit={item=>{
+      library.save(item)
+      setDraft(null)
+      if(item.id!==book)visit(item.id)
+    }}/>}
     {info&&<Sources span={data?.span??''} close={()=>setInfo(false)}/>}
   </>
 }

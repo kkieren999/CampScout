@@ -1,5 +1,5 @@
 import {useEffect, useRef, useState, useMemo} from 'react'
-import {CalendarDays, Check, Copy, Heart, Link2, Moon, Plus, Search, X, CalendarRange, Tent, ChartNoAxesColumn} from 'lucide-react'
+import {Bookmark, CalendarDays, Check, Copy, Heart, Link2, Moon, Plus, Search, X, CalendarRange, Tent, ChartNoAxesColumn} from 'lucide-react'
 import {initial, tagLabel, groups, select, type Criteria, type Camp} from './data'
 import {Filters} from './filters'
 import {Choice, Dialog, Picture, Save, formatMean} from './common'
@@ -9,6 +9,7 @@ import './planner.css'
 
 type Update=(patch:Partial<Trip>)=>void
 type Props={
+  onSave:()=>void,
   camps:Camp[], criteria:Criteria, change:(updates:Partial<Criteria>)=>void,
   saved:string[], toggle:(id:string)=>void, open:(id:string)=>void,
   trip:Trip, update:Update, span:string, failed:boolean, warn:boolean
@@ -181,7 +182,8 @@ export default function Planner(props:Props){
               <div className="plan-tools">
                 {undo&&<button className="under" onClick={()=>{update(undo);setUndo(undefined)}}>Undo</button>}
                 {!full&&<button className="outline" onClick={()=>find.current?.scrollIntoView()}><Plus size={17}/>Add campground</button>}
-                <button className="primary" onClick={()=>setSharing(true)}><Link2 size={18}/>Share trip</button>
+                <button className="outline" onClick={()=>setSharing(true)}><Link2 size={18}/>Share trip</button>
+                <button className="primary" onClick={props.onSave}><Bookmark size={18}/>Save itinerary</button>
               </div>
             </div>
             <p className="plan-dates" aria-live="polite"><CalendarDays size={18}/>{dateLabel(trip.start)} – {dateLabel(trip.end)} · {nights(trip.start,trip.end)} {nights(trip.start,trip.end)===1?'night':'nights'}</p>

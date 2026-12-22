@@ -86,7 +86,7 @@ export function Sources({span,close}:{span:string,close:()=>void}) {
     <h3>Sources</h3>
     <p>© State of Queensland. CampScout adapts <a href="https://www.data.qld.gov.au/dataset/camping-and-vehicle-permits">camping permits</a> and the <a href="https://parks.qld.gov.au/parks?type=campground">park directory</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Coordinates are checked against QSpatial tourist points.</p>
     <p>Descriptions © <a href="https://www.detsi.qld.gov.au/help/legal/copyright">State of Queensland (Department of the Environment, Tourism, Science and Innovation)</a> 2017–2026, CC BY 4.0. Some descriptions shortened.</p>
-    <p>Maps use <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> and <a href="./map/README.txt">Natural Earth and Leaflet</a>. <a href="./licences.txt">Font and software licences</a>. Your shortlist and edited trip are stored in this browser. A shared trip link contains dates and campground IDs only.</p>
+    <p>Maps use <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> and <a href="./map/README.txt">Natural Earth and Leaflet</a>. <a href="./licences.txt">Font and software licences</a>. Your shortlist, saved itineraries, packing lists and notes stay in this browser. Clearing site data removes them. A shared trip link contains dates and campground IDs only.</p>
     <h3>Photography</h3>
     <p>The cover is an AI-generated Queensland camping illustration. Photos show the park or indicated region and may be cropped and resized. Each remains under its linked licence.</p>
     {Object.entries(credits).map(([key,info])=><div key={key} className="credit">

@@ -32,6 +32,17 @@ npm run dev
 
 The implementation lives in [Planner.tsx](src/Planner.tsx), [planning.ts](src/planning.ts) and [trip.ts](src/trip.ts). The date, comparison and link tests run with the other web tests.
 
+## Saved itineraries and trip preparation
+
+Go to [Saved trips](https://campscout-queensland.racingelm2048.chatgpt.site/#/trips) and select **New trip**. Alternatively, choose **Save itinerary** above the comparison in the trip planner.
+
+1. Give the itinerary a name, choose the first campground and set the arrival date. The planner supplies the dates and first shortlisted campground when available. Use **Change** or **Add stop** to search all listings. Shortlisted places and favourites appear first.
+2. Set nights per stop. The editor calculates consecutive dates in order, with one night minimum per stop and up to 366 nights total. Adding a stop moves one night from the last multi-night stay or extends checkout by a day. Reorder stops before saving. None of these actions reserves a site.
+3. Check the individual park links and customise your packing list. Starter suggestions come from the access and activity tags at the selected stops. Add, rename, tick or remove items. Resetting checks keeps item names. Editing the itinerary preserves the checklist, including custom entries, and adds suggestions for newly introduced activities.
+4. **Export calendar** creates a local iCalendar file with one all-day event per stop. The end date is checkout, so it is exclusive. Each entry includes the campground, park and official page. The file omits free-text notes and packing items. Import it into your calendar app. Re-export after changes because the file is a snapshot.
+
+Named itineraries keep their original dates even after the trip. Each is stored under a separate browser-local key starting with `campscout:itinerary:v1:`. An itinerary URL contains a local identifier and only opens the saved details on that browser. The existing **Share trip** link in the planner still shares only proposed dates and campground IDs. Other people using the same browser profile can see your saved trips and notes. Clearing site data removes them.
+
 ## Data foundations
 
 The directory, historical statistics and Python importer can be used independently of the web app.

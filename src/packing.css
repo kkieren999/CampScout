@@ -1,0 +1,26 @@
+.packing{min-width:0;padding:clamp(16px,2vw,24px);border:1px solid var(--line);border-radius:18px;background:white}
+.packing-heading,.packing-heading h2,.packing-new,.packing-row,.packing-row label,.packing-section h3,.packing-feedback,.packing-footer{display:flex;align-items:center;gap:10px}
+.packing-heading,.packing-section h3,.packing-feedback,.packing-footer{justify-content:space-between;flex-wrap:wrap}
+.packing-heading h2{font-size:1.35rem}
+.packing-heading svg,.packing-heading span{color:var(--green)}
+.packing-heading span{font-size:.91rem;font-weight:630}
+.packing progress{display:block;appearance:none;width:100%;border:none;overflow:hidden;border-radius:10px;height:8px;background:#e5eee8;accent-color:var(--green);margin:14px 0 20px}
+.packing progress::-webkit-progress-bar{background:#e5eee8}
+.packing progress::-webkit-progress-value{background:var(--green);border-radius:10px}
+.packing progress::-moz-progress-bar{background:var(--green)}
+.packing-new{margin-bottom:15px}
+.packing input:not([type=checkbox]){flex:1;min-width:0;width:100%;border-radius:11px;padding:9px 13px;border:1px solid var(--line);background:white}
+.packing .primary{min-height:43px;padding:9px 16px;font-size:.95rem;gap:5px}
+.packing button:disabled{cursor:default;opacity:.53}
+.packing-feedback{position:sticky;bottom:12px;margin:12px 0 0;background:var(--light);border:1px solid #c6ddcf;padding:8px 13px;border-radius:9px;font-size:.9rem;color:var(--pine)}
+.packing-section h3{color:var(--pine);font-size:1rem;margin:21px 0 7px}
+.packing-section h3 span{color:var(--muted);font:520 .88rem DM,sans-serif;letter-spacing:0}
+.packing-row{gap:2px;min-height:42px}
+.packing-row+.packing-row{border-top:1px solid #eaf0ed}
+.packing-row label{cursor:pointer;flex:1;min-width:0;overflow-wrap:anywhere;line-height:1.35;padding:10px 0;gap:11px}
+.packing-row input[type=checkbox]{flex-shrink:0;width:19px;height:19px;margin:0;accent-color:var(--green);cursor:pointer}
+.packing-row input:checked+span{color:var(--muted);text-decoration:line-through}
+.packing-row button{height:36px;width:36px;color:var(--muted);border-radius:50%}
+.packing-row button:hover{color:var(--pine);background:var(--light)}
+.packing-footer{margin-top:15px;border-top:1px solid var(--line);padding-top:15px;font-size:.93rem;color:var(--green)}
+@media(max-width:540px){.packing-row button{height:40px;width:38px}.packing .primary{padding-inline:12px}}
