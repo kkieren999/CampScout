@@ -5,6 +5,7 @@ import {calendarFilename,makeCalendar} from './calendar'
 import {campName,dayText,stayText} from './ItineraryEditor'
 import {orderTrips,type Itinerary} from './itineraries'
 import {nights,today} from './planning'
+import {TripConditions} from './TripConditions'
 import Packing from './Packing.tsx'
 import type {Camp} from './data'
 import './trips.css'
@@ -86,6 +87,10 @@ function TripPage({t,camps,save,visit,edit,remove,temporary,open}:TripsProps&{t:
       ?'Open the .ics file in your calendar to import one all-day event per stop. Notes and packing items stay in this browser.'
       :'Your itinerary changed. Export a new calendar file to include your edits.'}</p>}
     {error&&<p className="notice" role="alert">{error}</p>}
+    <TripConditions key={calendarVersion} stays={t.stops.flatMap(s=>{
+      const camp=camps.find(c=>c.id===s.campId)
+      return camp?[{camp,start:s.start,end:s.end}]:[]
+    })}/>
     <div className="book-body">
       <div className="route-panel">
         <h2><MapPin size={22}/>Itinerary</h2>

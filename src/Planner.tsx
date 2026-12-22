@@ -5,6 +5,7 @@ import {Filters} from './filters'
 import {Choice, Dialog, Picture, Save, formatMean} from './common'
 import {assess, quieter, nights, addDays, today} from './planning'
 import {defaultTrip, writeTrip, type Trip} from './trip'
+import {TripConditions} from './TripConditions'
 import './planner.css'
 
 type Update=(patch:Partial<Trip>)=>void
@@ -107,6 +108,7 @@ function Comparison({camp,trip,update,open,saved,toggle}:{camp:Camp}&Pick<Props,
       <div className="compare-name">
         <h3><button onClick={()=>open(camp.id)}>{shortName(camp)}</button></h3><p>{camp.park}</p>
       </div>
+      <TripConditions compact stays={[{camp,start:trip.start,end:trip.end}]}/>
       <div className="trip-stats">
         {info.reason?<p className="muted">{info.reason} Demand is unknown for these dates.</p>:<>
           <div><span>Seasonal average</span><strong>{formatMean(info.monthMean!)}</strong></div>
@@ -166,7 +168,7 @@ export default function Planner(props:Props){
     <div className="plan-hero">
       <div className="wrap">
         <h1>Plan your trip<span>.</span></h1>
-        <p>Compare campgrounds and find quieter nights.</p>
+        <p>Compare stays, check park alerts and find quieter nights.</p>
       </div>
     </div>
     <div className="wrap">

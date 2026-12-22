@@ -3,6 +3,8 @@ import {CalendarRange, CalendarDays, MapPin, Info, Map as MapIcon} from 'lucide-
 import {Dialog, Save, Picture, formatMean, type SaveProps} from './common'
 import {formatMonth, months, regions, tagLabel, type HistoryStats} from './data'
 import {credits} from './photos'
+import {addDays,today} from './planning'
+import {TripConditions} from './TripConditions'
 
 function median(value:number|null,unit:string) {
   return value===null?'Unknown':value+' '+unit+(value===1?'':'s')
@@ -58,7 +60,8 @@ export function Profile({camp,month,span,close,onMap,onPlan,planLabel,...save}:S
         <button className="outline" onClick={onPlan}><CalendarRange size={18}/>{planLabel}</button>
         <button className="outline" onClick={onMap}><MapIcon size={18}/> View on map</button>
       </div>
-      <p className="muted">Check <a href={camp.url} target="_blank" rel="noreferrer">official park details</a> for current restrictions, permits and closures. CampScout shows historical bookings only.</p>
+      <p className="muted">Check <a href={camp.url} target="_blank" rel="noreferrer">official park details</a> for current restrictions, permits and closures.</p>
+      <TripConditions compact profile stays={[{camp,start:today(),end:addDays(today(),2)}]}/>
       {camp.coordinate_check!=='within_1km' && <p className="notice"><Info size={18}/>{camp.coordinate_check==='review'?'Location sources differ by over 1 km. Check the park map before travelling.':'This park location has no independent map match. Verify the site with the park.'}</p>}
       <div className="detail-block">
         <h3>Access and facilities</h3>
@@ -83,6 +86,9 @@ export function Sources({span,close}:{span:string,close:()=>void}) {
     <p>Monthly lows are shown only when every month has bookings, with at least 30 arrival records and 12 active reporting months. “Lowest average” sorts by average people booked per night for your chosen month. With “Any month” selected, it gives each calendar month equal weight. Listings with limited or missing figures appear last.</p>
     <p>“Most booked” uses total person-nights for the whole period. Some listings share a permit area. Figures reflect bookings, including infants, and cannot establish attendance, capacity or current availability.</p>
     <p>Tags come from the parks directory. A missing tag means a facility or activity may be unlisted. Map points may represent a whole zone or a walking route.</p>
+    <h3>Park alerts and weather</h3>
+    <p>CampScout matches <a href="https://parks.qld.gov.au/park-alerts">Queensland Parks notices</a> by park name and effective dates, including checkout. A notice may cover only one facility. Missing or delayed notices are possible. Confirm access and check <a href="https://www.bom.gov.au/weather-and-climate/warnings-and-alerts">Bureau warnings</a> before setting out.</p>
+    <p>The statewide list is collected hourly when available. Titles, categories and periods are adapted from © State of Queensland, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Weather data by <a href="https://open-meteo.com/">Open-Meteo</a>, CC BY 4.0, summarised for each day in Queensland time. Forecast requests use public campground coordinates. Trip dates, notes and packing lists stay out of these requests.</p>
     <h3>Sources</h3>
     <p>© State of Queensland. CampScout adapts <a href="https://www.data.qld.gov.au/dataset/camping-and-vehicle-permits">camping permits</a> and the <a href="https://parks.qld.gov.au/parks?type=campground">park directory</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Coordinates are checked against QSpatial tourist points.</p>
     <p>Descriptions © <a href="https://www.detsi.qld.gov.au/help/legal/copyright">State of Queensland (Department of the Environment, Tourism, Science and Innovation)</a> 2017–2026, CC BY 4.0. Some descriptions shortened.</p>

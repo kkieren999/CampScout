@@ -1,0 +1,71 @@
+.conditions{container-type:inline-size;min-width:0;border-radius:18px;border:1px solid var(--line);padding:clamp(16px,2vw,24px);margin:0 0 26px;color:var(--dark);overflow-wrap:anywhere}
+.condition-heading,.condition-stops,.conditions h3,.condition-source,.weather-day,.weather-date,.weather-facts,.weather-facts>span,.temperatures,.stop-count,.condition-foot{display:flex;align-items:center;gap:8px}
+.condition-heading,.condition-source,.weather-day{justify-content:space-between}
+.condition-heading{flex-wrap:wrap;gap:5px 16px}
+.condition-heading h2{font-size:1.35rem}
+.conditions-refresh{font-size:.89rem;color:var(--green);min-height:32px;gap:6px}
+.conditions-refresh:hover,.conditions summary:hover,.park-notice:hover strong{text-decoration:underline}
+.conditions-refresh:disabled{cursor:wait;color:var(--muted)}
+.condition-stops{margin-top:14px;flex-wrap:wrap}
+.condition-stops button,.condition-stops select{min-width:0;max-width:100%;font:inherit;color:var(--pine);font-weight:620;font-size:.92rem;padding:9px 14px;border:1px solid var(--line);border-radius:12px;background:white;text-align:left}
+.condition-stops button:hover{background:var(--light)}
+.condition-stops button[aria-pressed=true]{color:white;background:var(--pine);border-color:var(--pine)}
+.stop-count,.conditions h3 span{background:#ffebd6;color:#803909;border-radius:9px;font-size:.84rem;font-weight:700;gap:4px;padding:2px 7px}
+.condition-body{display:grid;grid-template-columns:minmax(0,.96fr) minmax(0,1.04fr);margin-top:18px;padding-top:18px;border-top:1px solid var(--line);font-size:.94rem}
+.conditions h3{font-size:1.08rem}
+.conditions h3 svg{color:var(--green)}
+.park-notices h3 .lucide-triangle-alert{color:#a94d11}
+.park-notices,.local-weather{display:flex;flex-direction:column;min-width:0}
+.park-notices{padding-right:24px}
+.local-weather{padding-left:24px;border-left:1px solid var(--line)}
+.condition-sub,.condition-source,.condition-note,.park-notice span{font-size:.86rem;color:var(--muted)}
+.condition-sub{margin:4px 0 12px}
+.park-notice{border-radius:11px;display:grid;gap:3px;padding:12px 14px;background:#f5f7f5;text-decoration:none;margin-bottom:8px}
+.park-notice:has(.restricted){background:#fff4e7}
+.park-notice span:first-child{font-weight:680;color:var(--pine);font-size:.81rem}
+.park-notice span.restricted{color:#944306}
+.park-notice strong{font-weight:660;line-height:1.35}
+.park-notice svg{margin-left:4px}
+.condition-note{margin:6px 0 10px}
+.condition-warning{padding:10px 12px;margin-bottom:10px;color:#763707;background:#fff1df;border-radius:9px;font-size:.9rem}
+.conditions summary{font-weight:630;color:var(--green);cursor:pointer;padding:5px 0 9px}
+.condition-source{border-top:1px solid #e4eae6;flex-wrap:wrap;gap:4px 10px;margin-top:auto;padding-top:12px;font-size:.8rem}
+.condition-source a{font-weight:600;color:var(--green)}
+.weather-day{padding:10px 0;border-bottom:1px solid #e9eeeb;gap:6px 10px}
+.weather-day:first-child{padding-top:2px}
+.weather-day:last-child{border-bottom:none}
+.weather-date{flex:1;min-width:0;line-height:1.32;gap:10px}
+.weather-date>div{display:grid;gap:2px}
+.weather-date span,.weather-facts{font-size:.82rem;color:#4d625a}
+.weather-date svg,.weather-facts svg{color:#316e83}
+.weather-date .sun-icon{color:#bd690c}
+.temperatures{font-size:1.05rem;gap:6px;color:var(--muted);font-variant-numeric:tabular-nums}
+.temperatures strong{color:var(--dark)}
+.weather-facts{display:grid;gap:1px;min-width:126px;margin-left:5%}
+.weather-facts>span{gap:5px}
+.past-conditions{font-size:.95rem;color:var(--muted);margin-bottom:22px}
+.compact-conditions{margin:0 0 16px;padding:0;border:none;border-radius:12px}
+.profile .compact-conditions{margin:16px 0}
+.condition-toggle{display:flex;width:100%;text-align:left;gap:11px;background:#edf5f0;color:var(--pine);padding:13px;border-radius:12px}
+.condition-toggle>span{display:grid;gap:2px;flex:1}
+.condition-toggle strong{font-size:.95rem}
+.condition-toggle span span{font-size:.85rem;font-weight:500}
+.condition-toggle.flagged{background:#fff2df;color:#773804}
+.condition-toggle[aria-expanded=true] .lucide-chevron-down{transform:rotate(180deg)}
+.condition-toggle:hover{box-shadow:inset 0 0 0 1px currentColor}
+.compact-conditions .condition-body{margin-top:0;border:none}
+.condition-foot{justify-content:flex-end;margin-top:5px}
+@container (max-width:850px){
+  .condition-body{grid-template-columns:minmax(0,1fr);gap:22px}
+  .park-notices{padding-right:0}
+  .local-weather{border-left:none;padding-left:0}
+}
+@container (max-width:440px){
+  .condition-stops button{width:100%;justify-content:space-between}
+  .weather-day{flex-wrap:wrap}
+  .weather-facts{width:100%;display:flex;gap:15px;flex-wrap:wrap;margin:0 0 0 32px}
+  .weather-facts>span{gap:4px}
+  .condition-heading h2{font-size:1.16rem}
+  .condition-toggle{padding:11px;gap:8px}
+  .condition-source{align-items:start;flex-direction:column}
+}

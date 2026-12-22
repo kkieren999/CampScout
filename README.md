@@ -43,7 +43,17 @@ Go to [Saved trips](https://campscout-queensland.racingelm2048.chatgpt.site/#/tr
 
 Named itineraries keep their original dates even after the trip. Each is stored under a separate browser-local key starting with `campscout:itinerary:v1:`. An itinerary URL contains a local identifier and only opens the saved details on that browser. The existing **Share trip** link in the planner still shares only proposed dates and campground IDs. Other people using the same browser profile can see your saved trips and notes. Clearing site data removes them.
 
-## Queensland park alerts
+## Phase 5 · Park alerts and weather
+
+Open a saved trip and select a stop under **Park alerts & weather**. Each stop uses its own dates, including the day you travel home. The planner has an expandable conditions panel on each comparison card, and campground profiles show the next three days. Conditions are independent of historical demand. A quieter date can still coincide with a closure.
+
+- Alerts match affected park names and date ranges, including a named section when a notice covers its parent park. A section-specific notice does not match sibling sections. Unrecognised periods remain visible for manual checking. Closures and access restrictions sort first. A park notice may concern only a facility, track or road. Check the linked notices and confirm access with the park, even when no alerts match.
+- The browser loads the [latest statewide update](https://raw.githubusercontent.com/kkieren999/CampScout/park-alerts/park-alerts.json). If the feed fails, CampScout uses a verified copy from the session or release when available. The screen shows the collection time in Queensland time, warns at three hours and hides notices at 24 hours. The refresh button checks for a newer update without triggering a collection. This service cannot guarantee immediate warnings.
+- [Open-Meteo](https://open-meteo.com/en/docs) supplies a 14-day forecast at each campground point in Australia/Brisbane. Daily high and low temperatures, peak hourly precipitation probability, total precipitation, weather code and maximum 10 m wind speed are model estimates. Some campground points represent a wider area. Check [Bureau warnings](https://www.bom.gov.au/weather-and-climate/warnings-and-alerts) before travelling. Future trips outside the window show a date to check back. Past weather and notices are not archived in the app.
+- Forecast requests use public campground coordinates and a fixed window. They omit the itinerary, trip dates, browser location, packing list and notes. Requests go directly from the browser to GitHub and Open-Meteo, which can see the requester's IP address. Responses are reused in memory for up to 15 minutes. Forecasts and alerts can fail independently.
+- Weather data by Open-Meteo, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), filtered to the displayed dates and rounded for presentation. This build assumes non-commercial use of the free API. Review [Open-Meteo's terms and quotas](https://open-meteo.com/en/terms) before monetisation or scaling.
+
+### Queensland park alerts
 
 CampScout adapts the [Queensland Parks alerts](https://parks.qld.gov.au/park-alerts) listing. © State of Queensland (Department of the Environment, Tourism, Science and Innovation), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [importer](scripts/park_alerts.py) keeps notice IDs, titles, categories, effective periods and affected parks. It converts recognised periods to inclusive calendar dates and preserves the original wording. Publication dates are separate from dates of effect.
 
